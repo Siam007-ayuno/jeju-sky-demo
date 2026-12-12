@@ -34,7 +34,9 @@ p{margin:0 0 14px}
 /* Header — sticky */
 header{position:sticky;top:0;z-index:30;background:rgba(255,250,246,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
-.brand{text-decoration:none;line-height:1.05;white-space:nowrap}
+.brand{text-decoration:none;line-height:1.05;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.brand img{height:46px;width:46px;object-fit:cover;border-radius:12px;background:#fff}
+.visit-logo{height:84px;width:84px;object-fit:cover;border-radius:16px;background:#fff;margin-bottom:10px}
 .brand b{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.14em;color:var(--pink-deep)}
 .brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.34em;color:var(--muted);margin-top:2px}
 .nav-right{display:flex;align-items:center;gap:10px}
@@ -190,6 +192,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 
 @media(max-width:480px){
   .brand b{font-size:18px;letter-spacing:.08em}
+  .brand img{height:34px;width:34px;border-radius:9px}
   .brand small{font-size:8px;letter-spacing:.26em}
   .icon-btn,.burger{width:40px;height:40px}
   .nav-right{gap:8px}
@@ -226,7 +229,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><b>JEJU SKY SHOP</b><small>KOREAN COSMETICS &amp; SKIN CARE</small></a>
+    <a class="brand" href="#top"><img src="assets/jeju-sky-logo.jpg" alt="The Jeju Sky — Jeju Sky Shop logo"><span><b>JEJU SKY SHOP</b><small>KOREAN COSMETICS &amp; SKIN CARE</small></span></a>
     <div class="nav-right">
       <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">⌕</button>
       <button class="icon-btn" id="cartOpen" aria-label="Open shopping bag">🛍<span class="cart-count" id="cartCount">0</span></button>
@@ -366,6 +369,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
     </div>
     <div class="visit-grid">
       <div class="visit-card">
+        <img class="visit-logo" src="assets/jeju-sky-logo.jpg" alt="The Jeju Sky — Jeju Sky Shop logo">
         <h3>Jeju Sky Shop</h3>
         <address>ARK Tower, Jasimuddin,<br>Uttara, Dhaka, Bangladesh</address>
         <div class="row"><b>Facebook:</b> <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a></div>
@@ -409,7 +413,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
         <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message on Facebook</a>
       </div>
     </div>
-    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · ARK Tower, Jasimuddin, Uttara, Dhaka · Demo concept by ObsidianHQ. All products shown are samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
+    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · ARK Tower, Jasimuddin, Uttara, Dhaka · Demo concept by ObsidianHQ. Logo: the shop's real logo from facebook.com/jejuskyshop. All products shown are samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
   </div>
 </footer>
 
