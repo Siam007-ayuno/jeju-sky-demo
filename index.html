@@ -103,8 +103,9 @@ section{padding:56px 0}
 
 /* Product cards */
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:999px;font-size:13px;cursor:pointer}
+.filters{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;border:1px solid var(--line);background:#fff;color:var(--ink);padding:12px 18px;border-radius:999px;font-size:13px;cursor:pointer;min-height:44px}
 .chip:hover{border-color:var(--pink)}
 .chip.active{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff;font-weight:700}
 .search-box{flex:1;min-width:200px;position:relative}
@@ -177,7 +178,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 .cart-item .ci-bd b{font-size:14px;display:block}
 .cart-item .ci-bd span{font-size:12px;color:var(--muted)}
 .qty{display:inline-flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap;row-gap:6px}
-.qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px;line-height:1}
+.qty button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:16px;line-height:1}
 .cart-empty{text-align:center;color:var(--muted);padding:50px 10px}
 .cart-foot{border-top:1px solid var(--line);padding:18px 20px;background:var(--pink-pale)}
 .cart-foot .total{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
@@ -190,6 +191,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 .sticky-bag span{font-size:13px}
 .sticky-bag .btn{padding:10px 20px}
 
+.desktop-nav{display:none}
 @media(max-width:480px){
   .brand b{font-size:18px;letter-spacing:.08em}
   .brand img{height:34px;width:34px;border-radius:9px}
@@ -197,6 +199,16 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
   .icon-btn,.burger{width:40px;height:40px}
   .nav-right{gap:8px}
   .wrap{padding:0 14px}
+  .hero-copy{padding:36px 14px 30px}
+  .hero-copy h1{font-size:36px}
+  .sec-head h2{font-size:28px}
+  section{padding:44px 0}
+  .card h3{font-size:16px}
+  .card .benefit{font-size:12px}
+  .card .price{font-size:13px}
+  .add-btn{padding:12px 8px;font-size:11px;min-height:44px}
+  .cat-tile .label b{font-size:18px}
+  .sticky-bag{left:10px;right:10px;bottom:10px}
 }
 @media(min-width:700px){
   .hero-grid{grid-template-columns:1.05fr 1fr}
@@ -220,6 +232,15 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
   .grid{grid-template-columns:repeat(4,1fr)}
   .hero-copy h1{font-size:64px}
   .wrap{padding:0 28px}
+  .desktop-nav{display:flex;gap:24px;align-items:center}
+  .desktop-nav a{text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+  .desktop-nav a:hover{color:var(--pink-deep)}
+  .card{transition:transform .3s ease,box-shadow .3s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(214,51,108,.14)}
+  .card .ph img{transition:transform .5s ease}
+  .card:hover .ph img{transform:scale(1.06)}
+  .cat-tile{transition:box-shadow .3s ease}
+  .cat-tile:hover{box-shadow:0 14px 30px rgba(214,51,108,.16)}
 }
 </style>
 </head>
@@ -230,6 +251,12 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top"><img src="assets/jeju-sky-logo.jpg" alt="The Jeju Sky — Jeju Sky Shop logo"><span><b>JEJU SKY SHOP</b><small>KOREAN COSMETICS &amp; SKIN CARE</small></span></a>
+    <nav class="desktop-nav" aria-label="Main menu">
+      <a href="#categories">Categories</a>
+      <a href="#best">Best Sellers</a>
+      <a href="#shop">Shop All</a>
+      <a href="#visit">Visit the Shop</a>
+    </nav>
     <div class="nav-right">
       <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">⌕</button>
       <button class="icon-btn" id="cartOpen" aria-label="Open shopping bag">🛍<span class="cart-count" id="cartCount">0</span></button>
@@ -273,7 +300,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
       </div>
     </div>
     <div class="hero-img">
-      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Editorial beauty portrait — Jeju Sky Shop">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" fetchpriority="high" alt="Editorial beauty portrait — Jeju Sky Shop">
       <div class="hero-tag"><b>New in store</b><br>New Korean arrivals, now in Uttara</div>
     </div>
   </div>
@@ -293,7 +320,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 <section id="categories">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2><p>From Korean skin care to dresses, shoes and bags — tap a category to shop it.</p></div>
+      <div><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2><p>From Korean skin care to dresses, shoes, bags and accessories — tap a category to shop it.</p></div>
     </div>
     <div class="cat-grid" id="catGrid"></div>
   </div>
@@ -318,7 +345,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
     </div>
     <div class="toolbar">
       <div class="filters" id="filters"></div>
-      <div class="search-box"><input type="search" id="searchInput" placeholder="Search dress, lipstick, bags…" aria-label="Search products"></div>
+      <div class="search-box"><input type="search" id="searchInput" placeholder="Search dress, perfume, earrings…" aria-label="Search products"></div>
       <div class="result-count" id="resultCount"></div>
     </div>
     <div class="trust-row">
@@ -433,7 +460,8 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 </aside>
 
 <script>
-const U=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w||900}&q=80`;
+const U=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w||600}&q=80`;
+const IMG=p=>p.local||U(p.img);
 const PRODUCTS=[
  {id:1, cat:"Dress", name:"Floral Midi Dress", benefit:"Soft, breathable and easy to wear all day.", img:"photo-1595777457583-95e059d581b8"},
  {id:2, cat:"Dress", name:"Pastel Summer Dress", benefit:"Light and airy for warm Dhaka days.", img:"photo-1572804013309-59a88b7e92f1"},
@@ -455,10 +483,20 @@ const PRODUCTS=[
  {id:18, cat:"Bags", name:"Everyday Backpack", benefit:"A neat everyday essential.", img:"photo-1553062407-98eeb64c6a62"},
  {id:19, cat:"Bags", name:"Classic Cream Handbag", benefit:"Polished, practical and pretty.", img:"photo-1606522754091-a3bbf9ad4cb3"},
  {id:20, cat:"Bags", name:"Structured Black Tote", benefit:"Roomy, polished and practical.", img:"photo-1614179689702-355944cd0918"},
- {id:21, cat:"Innerwear", name:"Soft White Everyday Top", benefit:"Breathable comfort, layer after layer.", img:"photo-1608234807905-4466023792f5"},
- {id:22, cat:"Innerwear", name:"Soft Lounge Sweatshirt", benefit:"Cosy, soft and easy to wear.", img:"photo-1620799140408-edc6dcb6d633"},
- {id:23, cat:"Innerwear", name:"Soft Everyday Tee", benefit:"Soft, stretchy and easy to wear.", img:"photo-1523381210434-271e8be1f52b"},
- {id:24, cat:"Innerwear", name:"Soft Everyday Blouse", benefit:"Soft, smart and easy to wear.", img:"photo-1551163943-3f6a855d1153"}
+ {id:21, cat:"Innerwear", name:"Soft Lounge Camisole", benefit:"Breathable comfort, layer after layer.", img:"photo-1608234807905-4466023792f5"},
+ {id:22, cat:"Innerwear", name:"Cosy Lounge Sweatshirt", benefit:"Cosy, soft and easy to wear.", img:"photo-1620799140408-edc6dcb6d633"},
+ {id:23, cat:"Innerwear", name:"Soft Everyday Lounge Tee", benefit:"Soft, stretchy and easy to wear.", img:"photo-1523381210434-271e8be1f52b"},
+ {id:24, cat:"Innerwear", name:"Light Lounge Blouse", benefit:"Soft, smart and easy to wear.", img:"photo-1551163943-3f6a855d1153"},
+ {id:25, cat:"Cosmetics", name:"Everyday Nail Polish", benefit:"Rich colour with a smooth, glossy finish.", img:"photo-1604654894610-df63bc536371"},
+ {id:26, cat:"Cosmetics", name:"Floral Perfume", benefit:"A light, fresh floral scent for every day.", local:"assets/perfume.jpg"},
+ {id:27, cat:"Cosmetics", name:"Light Liquid Foundation", benefit:"A smooth, natural finish that blends easily.", local:"assets/foundation.jpg"},
+ {id:28, cat:"Dress", name:"Classic White Everyday Top", benefit:"A clean, easy top that goes with everything.", local:"assets/white-tee.jpg"},
+ {id:29, cat:"Shoes", name:"Embellished Flat Sandals", benefit:"Sparkly, comfy flats for all-day wear.", local:"assets/sandals.jpg"},
+ {id:30, cat:"Accessories", name:"Gold Twist Hoop Earrings", benefit:"Light, pretty hoops with a soft shine.", img:"photo-1617038260897-41a1f14a8ca0"},
+ {id:31, cat:"Accessories", name:"Layered Gold Necklace", benefit:"Delicate layers with a pretty pendant.", img:"photo-1599643478518-a784e5dc4c8f"},
+ {id:32, cat:"Accessories", name:"Crystal Charm Bracelet", benefit:"Sparkly crystals on a delicate chain.", img:"photo-1573408301185-9146fe634ad0"},
+ {id:33, cat:"Accessories", name:"Pearl Hair Clips Set", benefit:"Pretty pearl clips for everyday hair days.", local:"assets/hair-clips.jpg"},
+ {id:34, cat:"Accessories", name:"Pearl Necklace", benefit:"Classic pearls, polished and pretty.", img:"photo-1515562141207-7a88fb7ce338"}
 ];
 const CATS=[
  {name:"Dress", label:"Women's Dress", img:"photo-1539109136881-3be0616acf4b"},
@@ -466,16 +504,17 @@ const CATS=[
  {name:"Body Wash", label:"Body Wash", img:"photo-1600428877878-1a0fd85beda8"},
  {name:"Shoes", label:"Shoes", img:"photo-1543163521-1bf539c55dd2"},
  {name:"Bags", label:"Bags", img:"photo-1566150905458-1bf1fc113f0d"},
- {name:"Innerwear", label:"Innerwear", img:"photo-1578932750294-f5075e85f44a"}
+ {name:"Innerwear", label:"Innerwear", img:"photo-1578932750294-f5075e85f44a"},
+ {name:"Accessories", label:"Accessories", img:"photo-1602173574767-37ac01994b2a"}
 ];
-const BEST=[1,5,7,17,9,14];
-const FILTERS=["All","Dress","Cosmetics","Body Wash","Shoes","Bags","Innerwear"];
+const BEST=[1,5,7,17,9,31];
+const FILTERS=["All","Dress","Cosmetics","Body Wash","Shoes","Bags","Innerwear","Accessories"];
 let activeFilter="All", cart={};
 
 const $=s=>document.querySelector(s);
 function cardHTML(p){
   return `<article class="card" data-cat="${p.cat}">
-    <div class="ph"><img src="${U(p.img)}" alt="${p.name}" loading="lazy"><span class="badge">Sample</span></div>
+    <div class="ph"><img src="${IMG(p)}" alt="${p.name}" loading="lazy"><span class="badge">Sample</span></div>
     <div class="bd"><span class="cat">${p.cat}</span><h3>${p.name}</h3>
     <p class="benefit">${p.benefit}</p>
     <p class="price">Price on enquiry <span>· ask us</span></p>
@@ -513,7 +552,7 @@ function updateCartUI(){
   if(!ids.length){box.innerHTML=`<p class="cart-empty">Your bag is empty.<br>Add a few favourites — prices are shared on enquiry.</p>`;return;}
   box.innerHTML=ids.map(id=>{
     const p=PRODUCTS.find(x=>x.id==id);
-    return `<div class="cart-item"><img src="${U(p.img,200)}" alt="${p.name}">
+    return `<div class="cart-item"><img src="${IMG(p)}" alt="${p.name}">
       <div class="ci-bd"><b>${p.name}</b><span>${p.cat} · Price on enquiry</span>
       <div class="qty"><button data-dec="${id}" aria-label="Decrease">−</button><span>${cart[id]}</span><button data-inc="${id}" aria-label="Increase">+</button>
       <button data-rem="${id}" style="border:none;background:none;cursor:pointer;color:#d6336c;font-size:12px;margin-left:6px">Remove</button></div></div></div>`;
