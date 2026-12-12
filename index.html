@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jeju Sky Shop — Korean Cosmetics &amp; Women's Fashion | Uttara, Dhaka</title>
-<meta name="description" content="Jeju Sky Shop — Korean cosmetics & skin care and women's fashion in Uttara, Dhaka. Sample products shown for illustration; prices on enquiry. Visit us at ARK Tower, Jasimuddin, Uttara.">
+<meta name="description" content="Jeju Sky Shop — Korean cosmetics & skin care and women's fashion in Uttara, Dhaka. Real kurti photos from the shop; remaining products shown as samples; prices on enquiry. Visit us at ARK Tower, Jasimuddin, Uttara.">
 <style>
 :root{
   --pink:#f06292; --pink-deep:#d6336c; --pink-soft:#fdeef3; --pink-pale:#fff5f8;
@@ -346,7 +346,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 <section id="shop">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">The Collection</span><h2>Shop all</h2><p>Sample products shown for illustration — ask us on Facebook or in store for today's price and availability.</p></div>
+      <div><span class="eyebrow">The Collection</span><h2>Shop all</h2><p>Real photos from our shop, plus samples for illustration — ask us on Facebook or in store for today's price and availability.</p></div>
     </div>
     <div class="toolbar">
       <div class="filters" id="filters"></div>
@@ -445,7 +445,7 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
         <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message on Facebook</a>
       </div>
     </div>
-    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · ARK Tower, Jasimuddin, Uttara, Dhaka · Demo concept by ObsidianHQ. Logo: the shop's real logo from facebook.com/jejuskyshop. Real photos from the shop; remaining products shown as samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
+    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · ARK Tower, Jasimuddin, Uttara, Dhaka · Demo concept by ObsidianHQ. Logo: the shop's real logo from facebook.com/jejuskyshop. 24 of 52 products use the shop's real photos; remaining products shown as samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
   </div>
 </footer>
 
@@ -468,10 +468,10 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
 const U=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w||600}&q=80`;
 const IMG=p=>p.local||U(p.img);
 const PRODUCTS=[
- {id:1, cat:"Dress", name:"Floral Midi Dress", benefit:"Soft, breathable and easy to wear all day.", img:"photo-1595777457583-95e059d581b8", local:"assets/real/p1.jpg"},
- {id:2, cat:"Dress", name:"Pastel Summer Dress", benefit:"Light and airy for warm Dhaka days.", img:"photo-1572804013309-59a88b7e92f1", local:"assets/real/p2.jpg"},
- {id:3, cat:"Dress", name:"Everyday Cotton Dress", benefit:"Comfortable fit, gentle on skin.", img:"photo-1515372039744-b8f02a3ae446", local:"assets/real/p3.jpg"},
- {id:4, cat:"Dress", name:"Elegant Evening Dress", benefit:"A graceful silhouette for special days.", img:"photo-1496747611176-843222e1e57c", local:"assets/real/p4.jpg"},
+ {id:1, cat:"Dress", name:"Printed Kurti — Green", benefit:"Teal-green printed kurti, soft and easy to wear all day.", img:"photo-1595777457583-95e059d581b8", local:"assets/real/p1.jpg"},
+ {id:2, cat:"Dress", name:"Printed Kurti — Purple", benefit:"Lavender-purple printed kurti, light and airy.", img:"photo-1572804013309-59a88b7e92f1", local:"assets/real/p2.jpg"},
+ {id:3, cat:"Dress", name:"Printed Kurti — Dark Navy", benefit:"Dark navy paisley-print kurti, comfortable fit.", img:"photo-1515372039744-b8f02a3ae446", local:"assets/real/p3.jpg"},
+ {id:4, cat:"Dress", name:"Lavender Kurti", benefit:"Lavender long kurti with floral panel and purple sleeves.", img:"photo-1496747611176-843222e1e57c", local:"assets/real/p4.jpg"},
  {id:5, cat:"Cosmetics", name:"Korean Lip Tint", benefit:"A soft wash of lipstick colour that lasts.", img:"photo-1596462502278-27bfdc403348"},
  {id:6, cat:"Cosmetics", name:"Glow Makeup Essentials", benefit:"Everyday colour for a fresh, glowing look.", img:"photo-1571875257727-256c39da42af"},
  {id:7, cat:"Cosmetics", name:"Hydrating Facial Serum", benefit:"Light, gentle hydration for everyday glow.", img:"photo-1608571423902-eed4a5ad8108"},
@@ -495,16 +495,34 @@ const PRODUCTS=[
  {id:25, cat:"Cosmetics", name:"Everyday Nail Polish", benefit:"Rich colour with a smooth, glossy finish.", img:"photo-1604654894610-df63bc536371"},
  {id:26, cat:"Cosmetics", name:"Floral Perfume", benefit:"A light, fresh floral scent for every day.", local:"assets/perfume.jpg"},
  {id:27, cat:"Cosmetics", name:"Light Liquid Foundation", benefit:"A smooth, natural finish that blends easily.", local:"assets/foundation.jpg"},
- {id:28, cat:"Dress", name:"Classic White Everyday Top", benefit:"A clean, easy top that goes with everything.", local:"assets/real/p28.jpg"},
+ {id:28, cat:"Dress", name:"Printed Kurti — Cream/Peach", benefit:"Beige printed kurti set with cream salwar.", local:"assets/real/p28.jpg"},
  {id:29, cat:"Shoes", name:"Embellished Flat Sandals", benefit:"Sparkly, comfy flats for all-day wear.", local:"assets/sandals.jpg"},
  {id:30, cat:"Accessories", name:"Gold Twist Hoop Earrings", benefit:"Light, pretty hoops with a soft shine.", img:"photo-1617038260897-41a1f14a8ca0"},
  {id:31, cat:"Accessories", name:"Layered Gold Necklace", benefit:"Delicate layers with a pretty pendant.", img:"photo-1599643478518-a784e5dc4c8f"},
  {id:32, cat:"Accessories", name:"Crystal Charm Bracelet", benefit:"Sparkly crystals on a delicate chain.", img:"photo-1573408301185-9146fe634ad0", local:"assets/real/p32.jpg"},
  {id:33, cat:"Accessories", name:"Pearl Hair Clips Set", benefit:"Pretty pearl clips for everyday hair days.", local:"assets/hair-clips.jpg"},
- {id:34, cat:"Accessories", name:"Pearl Necklace", benefit:"Classic pearls, polished and pretty.", img:"photo-1515562141207-7a88fb7ce338"}
+ {id:34, cat:"Accessories", name:"Pearl Necklace", benefit:"Classic pearls, polished and pretty.", img:"photo-1515562141207-7a88fb7ce338"},
+ {id:35, cat:"Dress", name:"Printed Kurti — Purple · Close-Up", benefit:"Close-up of the lavender-purple geometric print.", local:"assets/real/jeju-04.webp"},
+ {id:36, cat:"Dress", name:"Printed Kurti — Dark Navy · Full Look", benefit:"Dark navy paisley kurti, full look.", local:"assets/real/jeju-07.webp"},
+ {id:37, cat:"Dress", name:"Printed Kurti — Green · With Black Salwar", benefit:"Teal-green kurti styled with a black salwar.", local:"assets/real/jeju-08.webp"},
+ {id:38, cat:"Dress", name:"Printed Kurti — Green · Detail", benefit:"Lower-half detail of the green printed kurti.", local:"assets/real/jeju-09.webp"},
+ {id:39, cat:"Dress", name:"Printed Kurti — Green · Sleeve Detail", benefit:"Sleeve and bangle close-up of the green kurti.", local:"assets/real/jeju-10.webp"},
+ {id:40, cat:"Dress", name:"Cherry-Print Long Kurti — Pink & Navy", benefit:"Pink and navy cherry-print long kurti.", local:"assets/real/jeju-11.webp"},
+ {id:41, cat:"Dress", name:"Printed Kurti — Purple · With Black Salwar", benefit:"Lavender-purple kurti styled with a black salwar.", local:"assets/real/jeju-12.webp"},
+ {id:42, cat:"Dress", name:"Printed Kurti — Dark Navy · Neckline Detail", benefit:"Neckline close-up of the dark navy paisley kurti.", local:"assets/real/jeju-13.webp"},
+ {id:43, cat:"Dress", name:"Printed Kurti — Dark Navy · Side View", benefit:"Side view of the dark navy paisley kurti.", local:"assets/real/jeju-15.webp"},
+ {id:44, cat:"Dress", name:"Printed Kurti — Purple · Neckline Detail", benefit:"Neckline close-up of the purple printed kurti.", local:"assets/real/jeju-16.webp"},
+ {id:45, cat:"Dress", name:"Lavender Kurti · Close-Up", benefit:"Close-up of the lavender kurti's floral panel.", local:"assets/real/jeju-17.webp"},
+ {id:46, cat:"Dress", name:"Printed Kurti — Dark Navy · With Palazzo", benefit:"Dark navy kurti styled with a black palazzo.", local:"assets/real/jeju-19.webp"},
+ {id:47, cat:"Dress", name:"Lavender Kurti · Side View", benefit:"Side view of the lavender long kurti.", local:"assets/real/jeju-21.webp"},
+ {id:48, cat:"Dress", name:"Printed Kurti — Cream · Sleeve Detail", benefit:"Sleeve and bracelet close-up of the beige printed kurti.", local:"assets/real/jeju-22.webp"},
+ {id:49, cat:"Dress", name:"Printed Kurti — Cream · Full Look", benefit:"Beige printed kurti set, full look.", local:"assets/real/jeju-23.webp"},
+ {id:50, cat:"Dress", name:"Cherry-Print Long Kurti · Sleeve Detail", benefit:"Cherry-print sleeve close-up.", local:"assets/real/jeju-24.webp"},
+ {id:51, cat:"Dress", name:"Cherry-Print Long Kurti · Full Look", benefit:"Cherry-print long kurti, full look.", local:"assets/real/jeju-25.webp"},
+ {id:52, cat:"Dress", name:"Printed Kurti — Cream · Garden Look", benefit:"Beige printed kurti set, garden photoshoot.", local:"assets/real/jeju-26.webp"}
 ];
 const CATS=[
- {name:"Dress", label:"Women's Dress", img:"photo-1539109136881-3be0616acf4b"},
+ {name:"Dress", label:"Women's Dress", img:"photo-1539109136881-3be0616acf4b", local:"assets/real/jeju-11.webp"},
  {name:"Cosmetics", label:"Cosmetics", img:"photo-1522337660859-02fbefca4702"},
  {name:"Body Wash", label:"Body Wash", img:"photo-1600428877878-1a0fd85beda8"},
  {name:"Shoes", label:"Shoes", img:"photo-1543163521-1bf539c55dd2"},
@@ -512,7 +530,7 @@ const CATS=[
  {name:"Innerwear", label:"Innerwear", img:"photo-1578932750294-f5075e85f44a"},
  {name:"Accessories", label:"Accessories", img:"photo-1602173574767-37ac01994b2a"}
 ];
-const BEST=[1,5,7,17,9,31];
+const BEST=[1,2,3,5,17,31];
 const FILTERS=["All","Dress","Cosmetics","Body Wash","Shoes","Bags","Innerwear","Accessories"];
 let activeFilter="All", cart={};
 
@@ -529,7 +547,7 @@ function renderCats(){
   $("#catGrid").innerHTML=CATS.map((c,i)=>{
     const n=PRODUCTS.filter(p=>p.cat===c.name).length;
     return `<a class="cat-tile${i===0?' wide':''}" href="#shop" data-catlink="${c.name}">
-      <img src="${U(c.img,800)}" alt="${c.label}" loading="lazy">
+      <img src="${c.local||U(c.img,800)}" alt="${c.label}" loading="lazy">
       <span class="label"><span>Shop ${c.label}</span><b>${c.label}</b></span></a>`;
   }).join("");
 }
