@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeju Sky Shop — Korean Cosmetics &amp; Women's Fashion | Uttara, Dhaka</title>
+<meta name="description" content="Jeju Sky Shop — Korean cosmetics & skin care and women's fashion in Uttara, Dhaka. Sample products shown for illustration; prices on enquiry. Visit us at ARK Tower, Jasimuddin, Uttara.">
+<style>
+:root{
+  --pink:#f06292; --pink-deep:#d6336c; --pink-soft:#fdeef3; --pink-pale:#fff5f8;
+  --cream:#fffaf6; --sky:#a8d8ea; --sky-soft:#eaf6fb; --ink:#2b2326; --muted:#7a6a70;
+  --line:#f2d9e2; --white:#fff; --serif:Georgia,"Times New Roman",serif; --sans:Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
+.serif{font-family:var(--serif)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+p{margin:0 0 14px}
+.btn{display:inline-block;text-decoration:none;background:var(--pink-deep);color:#fff;border:1px solid var(--pink-deep);padding:14px 26px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;border-radius:999px;cursor:pointer}
+.btn:hover{opacity:.88}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.light{background:#fff;color:var(--pink-deep);border-color:#fff}
+.sample-note{display:inline-block;background:#fff3cd;border:1px solid #d9b96a;color:#6b5316;font-size:12px;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+
+/* Announcement bar */
+.announce{background:var(--pink-deep);color:#fff;text-align:center;font-size:12px;letter-spacing:.08em;padding:9px 14px}
+.announce a{color:#fff}
+
+/* Header — sticky */
+header{position:sticky;top:0;z-index:30;background:rgba(255,250,246,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+.brand{text-decoration:none;line-height:1.05;white-space:nowrap}
+.brand b{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.14em;color:var(--pink-deep)}
+.brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.34em;color:var(--muted);margin-top:2px}
+.nav-right{display:flex;align-items:center;gap:10px}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;background:#fff;border:1px solid var(--line);border-radius:50%;cursor:pointer;font-size:19px;color:var(--ink);text-decoration:none}
+.cart-count{position:absolute;top:-4px;right:-4px;background:var(--pink-deep);color:#fff;font-size:11px;font-weight:700;min-width:20px;height:20px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:var(--pink-deep);border:1px solid var(--pink-deep);border-radius:50%;cursor:pointer;padding:0}
+.burger span{display:block;width:20px;height:2px;background:#fff;transition:transform .25s ease,opacity .2s ease}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Slide-in menu */
+.menu-overlay{position:fixed;inset:0;background:rgba(43,35,38,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.menu-overlay.open{opacity:1;pointer-events:auto}
+.slide-menu{position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);background:#fff;z-index:41;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
+.slide-menu.open{transform:translateX(0)}
+.slide-menu header{position:static;background:#fff;border-bottom:1px solid var(--line)}
+.slide-menu .menu-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px}
+.slide-menu .menu-head b{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.12em;color:var(--pink-deep)}
+.slide-menu nav{display:flex;flex-direction:column;padding:10px 22px 22px;overflow-y:auto}
+.slide-menu nav a{text-decoration:none;padding:13px 0;border-bottom:1px solid var(--pink-pale);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.slide-menu nav a:hover{color:var(--pink-deep)}
+.menu-foot{margin-top:auto;padding:18px 22px;background:var(--pink-pale);font-size:13px;color:var(--muted)}
+.menu-foot a{color:var(--pink-deep);font-weight:700}
+
+/* Hero — one strong image + short headline */
+.hero{background:linear-gradient(120deg,var(--pink-pale) 0%,#fff 55%,var(--sky-soft) 100%)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:0}
+.hero-copy{padding:44px 20px 36px;max-width:640px;margin:0 auto}
+.hero-copy h1{font-size:44px;margin:14px 0 16px}
+.hero-copy h1 em{color:var(--pink-deep);font-style:italic}
+.hero-copy p{color:var(--muted);font-size:16px;max-width:46ch}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 18px}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px}
+.hero-meta b{color:var(--ink)}
+.hero-img{position:relative;min-height:420px}
+.hero-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero-tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);border-radius:14px;padding:12px 16px;font-size:13px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.hero-tag b{color:var(--pink-deep)}
+
+/* Features strip (ishop structure, Jeju look) */
+.features{background:#fff;border-bottom:1px solid var(--line)}
+.features-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.feature{padding:22px 18px;text-align:center;border-bottom:1px solid var(--pink-pale)}
+.feature .ic{font-size:26px}
+.feature b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:8px 0 2px}
+.feature span{font-size:13px;color:var(--muted)}
+
+/* Section headers */
+section{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sec-head h2{font-size:34px}
+.sec-head p{color:var(--muted);margin:6px 0 0;max-width:56ch}
+
+/* Category tiles — primary nav, asymmetric */
+.cat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cat-tile{position:relative;border-radius:18px;overflow:hidden;text-decoration:none;min-height:190px;display:block}
+.cat-tile img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .5s ease}
+.cat-tile:hover img{transform:scale(1.05)}
+.cat-tile .label{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(43,35,38,.72));color:#fff}
+.cat-tile .label b{font-family:var(--serif);font-weight:400;font-size:21px;display:block;line-height:1.1}
+.cat-tile .label span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.cat-tile.wide{grid-column:1/-1;min-height:220px}
+
+/* Product cards */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:999px;font-size:13px;cursor:pointer}
+.chip:hover{border-color:var(--pink)}
+.chip.active{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff;font-weight:700}
+.search-box{flex:1;min-width:200px;position:relative}
+.search-box input{width:100%;padding:11px 14px 11px 38px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff;font-family:var(--sans)}
+.search-box::before{content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--muted)}
+.result-count{font-size:13px;color:var(--muted);width:100%}
+.trust-row{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.trust{flex:1;min-width:150px;background:var(--pink-soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.trust b{display:block;color:var(--pink-deep);font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--pink-pale)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);color:var(--pink-deep);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.card .bd{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}
+.card .cat{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
+.card h3{font-size:18px;margin:6px 0 4px}
+.card .benefit{font-size:13px;color:var(--muted);margin-bottom:10px;flex:1}
+.card .price{font-size:14px;font-weight:700;margin-bottom:12px}
+.card .price span{font-weight:400;color:var(--muted);font-size:12px}
+.add-btn{width:100%;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:12px;border-radius:999px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;cursor:pointer}
+.add-btn:hover{background:var(--pink-deep);border-color:var(--pink-deep)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+
+/* Best sellers — horizontal scroll strip */
+.best{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.best-strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.best-strip .card{min-width:250px;max-width:250px;scroll-snap-align:start}
+
+/* Editorial banner */
+.banner{background:var(--pink-deep);color:#fff;border-radius:22px;padding:40px 28px;display:grid;gap:8px;overflow:hidden;position:relative}
+.banner h2{font-size:32px;color:#fff}
+.banner p{color:rgba(255,255,255,.88);max-width:52ch}
+.banner .btn{justify-self:start;margin-top:10px}
+
+/* UGC gallery */
+.ugc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ugc-grid a{border-radius:14px;overflow:hidden;aspect-ratio:1;display:block}
+.ugc-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.ugc-grid a:hover img{transform:scale(1.06)}
+
+/* Visit the shop */
+.visit{background:var(--sky-soft)}
+.visit-grid{display:grid;gap:26px}
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.visit-card h3{font-size:24px;margin-bottom:10px}
+.visit-card address{font-style:normal;color:var(--muted);margin-bottom:16px}
+.visit-card .row{margin-bottom:8px;font-size:14px}
+.visit-card .row b{color:var(--pink-deep)}
+
+/* Footer */
+footer{background:var(--ink);color:#e8dfe2;padding:48px 0 90px}
+.foot-grid{display:grid;gap:28px}
+footer h4{font-family:var(--serif);font-weight:400;font-size:20px;color:#fff;margin:0 0 12px;letter-spacing:.1em}
+footer a{color:#e8dfe2;text-decoration:none;display:block;padding:4px 0;font-size:14px}
+footer a:hover{color:var(--pink)}
+footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #453a3e;padding-top:18px}
+
+/* Cart drawer */
+.cart-overlay{position:fixed;inset:0;background:rgba(43,35,38,.45);z-index:50;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.cart-overlay.open{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,92vw);background:#fff;z-index:51;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
+.cart-drawer.open{transform:translateX(0)}
+.cart-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.cart-head b{font-family:var(--serif);font-weight:400;font-size:20px}
+.cart-items{flex:1;overflow-y:auto;padding:14px 20px}
+.cart-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--pink-pale)}
+.cart-item img{width:64px;height:80px;object-fit:cover;border-radius:10px}
+.cart-item .ci-bd{flex:1}
+.cart-item .ci-bd b{font-size:14px;display:block}
+.cart-item .ci-bd span{font-size:12px;color:var(--muted)}
+.qty{display:inline-flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap;row-gap:6px}
+.qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px;line-height:1}
+.cart-empty{text-align:center;color:var(--muted);padding:50px 10px}
+.cart-foot{border-top:1px solid var(--line);padding:18px 20px;background:var(--pink-pale)}
+.cart-foot .total{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+.cart-foot .gift{font-size:13px;color:var(--muted);margin-bottom:14px}
+.cart-foot .btn{width:100%;text-align:center}
+.close-x{background:none;border:none;font-size:22px;cursor:pointer;color:var(--ink);padding:4px 8px}
+
+/* Sticky mobile bag bar */
+.sticky-bag{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:35;background:var(--ink);color:#fff;border-radius:999px;padding:6px 6px 6px 18px;align-items:center;justify-content:space-between;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.sticky-bag span{font-size:13px}
+.sticky-bag .btn{padding:10px 20px}
+
+@media(max-width:480px){
+  .brand b{font-size:18px;letter-spacing:.08em}
+  .brand small{font-size:8px;letter-spacing:.26em}
+  .icon-btn,.burger{width:40px;height:40px}
+  .nav-right{gap:8px}
+  .wrap{padding:0 14px}
+}
+@media(min-width:700px){
+  .hero-grid{grid-template-columns:1.05fr 1fr}
+  .hero-copy{padding:70px 40px}
+  .hero-copy h1{font-size:56px}
+  .features-grid{grid-template-columns:repeat(4,1fr)}
+  .feature{border-bottom:none;border-right:1px solid var(--pink-pale)}
+  .feature:last-child{border-right:none}
+  .cat-grid{grid-template-columns:repeat(4,1fr)}
+  .cat-tile{min-height:230px}
+  .cat-tile.wide{grid-column:auto;min-height:230px}
+  .cat-tile:first-child{grid-column:span 2;grid-row:span 2;min-height:474px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .ugc-grid{grid-template-columns:repeat(6,1fr)}
+  .visit-grid{grid-template-columns:1.1fr 1fr}
+  .foot-grid{grid-template-columns:2fr 1fr 1fr}
+  .sticky-bag{display:none}
+  footer{padding-bottom:48px}
+}
+@media(min-width:1024px){
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .hero-copy h1{font-size:64px}
+  .wrap{padding:0 28px}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">Visit our Uttara shop — ARK Tower, Jasimuddin, Uttara, Dhaka &nbsp;·&nbsp; Authentic Korean cosmetics, in store now</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><b>JEJU SKY SHOP</b><small>KOREAN COSMETICS &amp; SKIN CARE</small></a>
+    <div class="nav-right">
+      <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">⌕</button>
+      <button class="icon-btn" id="cartOpen" aria-label="Open shopping bag">🛍<span class="cart-count" id="cartCount">0</span></button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+<aside class="slide-menu" id="slideMenu" aria-label="Site menu">
+  <div class="menu-head"><b>JEJU SKY SHOP</b><button class="close-x" id="menuClose" aria-label="Close menu">✕</button></div>
+  <nav>
+    <a href="#top">Home</a>
+    <a href="#categories">Shop by Category</a>
+    <a href="#best">Best Sellers</a>
+    <a href="#shop">Shop All</a>
+    <a href="#social">Follow Us</a>
+    <a href="#visit">Visit the Shop</a>
+    <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Facebook — Jeju Sky Shop ↗</a>
+  </nav>
+  <div class="menu-foot">Jeju Sky Shop — Korean Cosmetics &amp; Skin Care<br>ARK Tower, Jasimuddin, Uttara, Dhaka<br><a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a></div>
+</aside>
+
+<main id="top">
+
+<!-- HERO — one strong image + short headline -->
+<section class="hero" style="padding:0">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Uttara · Dhaka — Opened 28 August 2026</span>
+      <h1>Beauty from <em>Jeju Island</em>, now in Uttara.</h1>
+      <p>Korean cosmetics &amp; skin care, women's dresses, shoes, bags and more — everything under one roof, at our pink little shop in Uttara.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#shop">Shop the Collection</a>
+        <a class="btn ghost" href="#visit">Visit the Shop</a>
+      </div>
+      <div class="hero-meta">
+        <span><b>4,023</b> followers on Facebook</span>
+        <span><b>Cash on Delivery</b> across Bangladesh</span>
+        <span><b>Authentic</b> Korean products</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Editorial beauty portrait — Jeju Sky Shop">
+      <div class="hero-tag"><b>New in store</b><br>New Korean arrivals, now in Uttara</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES STRIP -->
+<div class="features">
+  <div class="wrap features-grid">
+    <div class="feature"><div class="ic">✦</div><b>Authentic Korean Products</b><span>Genuine cosmetics &amp; skin care</span></div>
+    <div class="feature"><div class="ic">◈</div><b>Cash on Delivery</b><span>Pay when your order arrives</span></div>
+    <div class="feature"><div class="ic">✈</div><b>Delivery Across Bangladesh</b><span>From our Uttara shop to your door</span></div>
+    <div class="feature"><div class="ic">↺</div><b>Easy Exchange</b><span>Simple, friendly in-store exchange</span></div>
+  </div>
+</div>
+
+<!-- SHOP BY CATEGORY -->
+<section id="categories">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2><p>From Korean skin care to dresses, shoes and bags — tap a category to shop it.</p></div>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="best" id="best">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Most Loved</span><h2>Best sellers</h2><p>The pieces our customers keep coming back for — with a quick note on why they love them.</p></div>
+      <a class="btn ghost" href="#shop">View All →</a>
+    </div>
+    <div class="best-strip" id="bestStrip"></div>
+  </div>
+</section>
+
+<!-- SHOP ALL -->
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">The Collection</span><h2>Shop all</h2><p>Sample products shown for illustration — ask us on Facebook or in store for today's price and availability.</p></div>
+    </div>
+    <div class="toolbar">
+      <div class="filters" id="filters"></div>
+      <div class="search-box"><input type="search" id="searchInput" placeholder="Search dress, lipstick, bags…" aria-label="Search products"></div>
+      <div class="result-count" id="resultCount"></div>
+    </div>
+    <div class="trust-row">
+      <div class="trust"><b>✓ Authentic Korean products</b> Genuine, sourced with care</div>
+      <div class="trust"><b>✓ Cash on Delivery</b> Pay at your doorstep</div>
+      <div class="trust"><b>✓ Delivery across Bangladesh</b> From Uttara to anywhere</div>
+      <div class="trust"><b>✓ Easy exchange</b> In store, no fuss</div>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- EDITORIAL BANNER -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="banner">
+      <span class="eyebrow" style="color:#ffd9e6">New Season · In Store Now</span>
+      <h2>Fresh arrivals, in store now.</h2>
+      <p>New Korean skin care, new dresses, new bags — walk into our pink shop in Uttara and see what's new this week, or message us on Facebook.</p>
+      <a class="btn light" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message Us on Facebook →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL / UGC GALLERY -->
+<section id="social" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Follow Along</span><h2>@jejuskyshop on Facebook</h2><p>Shop tours, new arrivals and everyday favourites from our Uttara shop. Follow us for the latest drops.</p></div>
+      <a class="btn ghost" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Follow on Facebook ↗</a>
+    </div>
+    <div class="ugc-grid">
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Makeup favourites"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Pretty in pink"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Beauty look"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Everyday glow"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Shopping day"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Fashion favourite"></a>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT THE SHOP -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Come Say Hello</span><h2>Visit the shop</h2><p>Our pink shop in Uttara — walk in, try things on, and ask us anything about Korean skin care.</p></div>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Jeju Sky Shop</h3>
+        <address>ARK Tower, Jasimuddin,<br>Uttara, Dhaka, Bangladesh</address>
+        <div class="row"><b>Facebook:</b> <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a></div>
+        <div class="row"><b>Opened:</b> 28 August 2026 — our grand opening</div>
+        <div class="row"><b>What we sell:</b> Korean cosmetics &amp; skin care, women's dresses &amp; tops, body wash, shoes, bags, innerwear, jewellery &amp; hair accessories</div>
+        <p style="margin-top:14px"><a class="btn" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message Us on Facebook</a></p>
+      </div>
+      <div class="visit-card" style="background:var(--pink-soft)">
+        <h3>Shopping with us</h3>
+        <div class="row">✓ <b>Authentic Korean products</b> — genuine cosmetics &amp; skin care</div>
+        <div class="row">✓ <b>Cash on Delivery</b> — pay when your order arrives</div>
+        <div class="row">✓ <b>Delivery across Bangladesh</b> — from our Uttara shop</div>
+        <div class="row">✓ <b>Easy exchange</b> — simple, friendly, in store</div>
+        <p style="margin-top:14px;color:var(--muted);font-size:14px">Prices are shared on enquiry — message us on Facebook or visit the shop for today's price and availability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>JEJU SKY SHOP</h4>
+        <p style="color:#cbb9bf;font-size:14px;max-width:42ch">Korean Cosmetics &amp; Skin Care — a women's fashion &amp; beauty boutique in Uttara, Dhaka. Beauty from Jeju Island, now in Bangladesh.</p>
+        <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Facebook — facebook.com/jejuskyshop ↗</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#categories">Shop by Category</a>
+        <a href="#best">Best Sellers</a>
+        <a href="#shop">Shop All</a>
+        <a href="#visit">Visit the Shop</a>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <a href="#visit">ARK Tower, Jasimuddin</a>
+        <a href="#visit">Uttara, Dhaka</a>
+        <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · ARK Tower, Jasimuddin, Uttara, Dhaka · Demo concept by ObsidianHQ. All products shown are samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
+  </div>
+</footer>
+
+<!-- Sticky mobile bag bar -->
+<div class="sticky-bag" id="stickyBag"><span>🛍 <b id="stickyCount">0</b> item(s) in your bag</span><button class="btn" id="stickyView">View Bag</button></div>
+
+<!-- Cart drawer -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+  <div class="cart-head"><b>Your Bag</b><button class="close-x" id="cartClose" aria-label="Close bag">✕</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="total"><span>Total</span><b>Price on enquiry</b></div>
+    <p class="gift">Prices are shared on enquiry — message us on Facebook or visit the shop for today's price and availability.</p>
+    <button class="btn" id="enquireBtn">Enquire on Facebook →</button>
+  </div>
+</aside>
+
+<script>
+const U=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w||900}&q=80`;
+const PRODUCTS=[
+ {id:1, cat:"Dress", name:"Floral Midi Dress", benefit:"Soft, breathable and easy to wear all day.", img:"photo-1595777457583-95e059d581b8"},
+ {id:2, cat:"Dress", name:"Pastel Summer Dress", benefit:"Light and airy for warm Dhaka days.", img:"photo-1572804013309-59a88b7e92f1"},
+ {id:3, cat:"Dress", name:"Everyday Cotton Dress", benefit:"Comfortable fit, gentle on skin.", img:"photo-1515372039744-b8f02a3ae446"},
+ {id:4, cat:"Dress", name:"Elegant Evening Dress", benefit:"A graceful silhouette for special days.", img:"photo-1496747611176-843222e1e57c"},
+ {id:5, cat:"Cosmetics", name:"Korean Lip Tint", benefit:"A soft wash of lipstick colour that lasts.", img:"photo-1596462502278-27bfdc403348"},
+ {id:6, cat:"Cosmetics", name:"Glow Makeup Essentials", benefit:"Everyday colour for a fresh, glowing look.", img:"photo-1571875257727-256c39da42af"},
+ {id:7, cat:"Cosmetics", name:"Hydrating Facial Serum", benefit:"Light, gentle hydration for everyday glow.", img:"photo-1608571423902-eed4a5ad8108"},
+ {id:8, cat:"Cosmetics", name:"Daily Moisturising Cream", benefit:"Soft, smooth skin, morning to night.", img:"photo-1599305090598-fe179d501227"},
+ {id:9, cat:"Body Wash", name:"Gentle Bath Soap Bars", benefit:"Mild, everyday cleansing bars.", img:"photo-1584305574647-0cc949a2bb9f"},
+ {id:10, cat:"Body Wash", name:"Nourishing Body Oil", benefit:"Soft, light moisture for smooth skin.", img:"photo-1617897903246-719242758050"},
+ {id:11, cat:"Body Wash", name:"Soothing Skin Treatment", benefit:"A calm, gentle treatment for soft skin.", img:"photo-1570172619644-dfd03ed5d881"},
+ {id:12, cat:"Body Wash", name:"Floral Bath Soap", benefit:"A gentle floral scent for the bath.", img:"photo-1600857544200-b2f666a9a2ec"},
+ {id:13, cat:"Shoes", name:"Floral Heeled Pumps", benefit:"Comfortable height for all-day wear.", img:"photo-1543163521-1bf539c55dd2"},
+ {id:14, cat:"Shoes", name:"Colourful Everyday Sneakers", benefit:"Easy style with every outfit.", img:"photo-1560769629-975ec94e6a86"},
+ {id:15, cat:"Shoes", name:"Suede Everyday Shoes", benefit:"Step in and go — light and comfy.", img:"photo-1560343090-f0409e92791a"},
+ {id:16, cat:"Shoes", name:"Classic Black Heels", benefit:"Smart and easy for everyday.", img:"photo-1596703263926-eb0762ee17e4"},
+ {id:17, cat:"Bags", name:"Pink Chain Shoulder Bag", benefit:"Light, pretty and easy to carry.", img:"photo-1566150905458-1bf1fc113f0d"},
+ {id:18, cat:"Bags", name:"Everyday Backpack", benefit:"A neat everyday essential.", img:"photo-1553062407-98eeb64c6a62"},
+ {id:19, cat:"Bags", name:"Classic Cream Handbag", benefit:"Polished, practical and pretty.", img:"photo-1606522754091-a3bbf9ad4cb3"},
+ {id:20, cat:"Bags", name:"Structured Black Tote", benefit:"Roomy, polished and practical.", img:"photo-1614179689702-355944cd0918"},
+ {id:21, cat:"Innerwear", name:"Soft White Everyday Top", benefit:"Breathable comfort, layer after layer.", img:"photo-1608234807905-4466023792f5"},
+ {id:22, cat:"Innerwear", name:"Soft Lounge Sweatshirt", benefit:"Cosy, soft and easy to wear.", img:"photo-1620799140408-edc6dcb6d633"},
+ {id:23, cat:"Innerwear", name:"Soft Everyday Tee", benefit:"Soft, stretchy and easy to wear.", img:"photo-1523381210434-271e8be1f52b"},
+ {id:24, cat:"Innerwear", name:"Soft Everyday Blouse", benefit:"Soft, smart and easy to wear.", img:"photo-1551163943-3f6a855d1153"}
+];
+const CATS=[
+ {name:"Dress", label:"Women's Dress", img:"photo-1539109136881-3be0616acf4b"},
+ {name:"Cosmetics", label:"Cosmetics", img:"photo-1522337660859-02fbefca4702"},
+ {name:"Body Wash", label:"Body Wash", img:"photo-1600428877878-1a0fd85beda8"},
+ {name:"Shoes", label:"Shoes", img:"photo-1543163521-1bf539c55dd2"},
+ {name:"Bags", label:"Bags", img:"photo-1566150905458-1bf1fc113f0d"},
+ {name:"Innerwear", label:"Innerwear", img:"photo-1578932750294-f5075e85f44a"}
+];
+const BEST=[1,5,7,17,9,14];
+const FILTERS=["All","Dress","Cosmetics","Body Wash","Shoes","Bags","Innerwear"];
+let activeFilter="All", cart={};
+
+const $=s=>document.querySelector(s);
+function cardHTML(p){
+  return `<article class="card" data-cat="${p.cat}">
+    <div class="ph"><img src="${U(p.img)}" alt="${p.name}" loading="lazy"><span class="badge">Sample</span></div>
+    <div class="bd"><span class="cat">${p.cat}</span><h3>${p.name}</h3>
+    <p class="benefit">${p.benefit}</p>
+    <p class="price">Price on enquiry <span>· ask us</span></p>
+    <button class="add-btn" data-add="${p.id}">Quick Add +</button></div></article>`;
+}
+function renderCats(){
+  $("#catGrid").innerHTML=CATS.map((c,i)=>{
+    const n=PRODUCTS.filter(p=>p.cat===c.name).length;
+    return `<a class="cat-tile${i===0?' wide':''}" href="#shop" data-catlink="${c.name}">
+      <img src="${U(c.img,800)}" alt="${c.label}" loading="lazy">
+      <span class="label"><span>Shop ${c.label}</span><b>${c.label}</b></span></a>`;
+  }).join("");
+}
+function renderBest(){
+  $("#bestStrip").innerHTML=BEST.map(id=>cardHTML(PRODUCTS.find(p=>p.id===id))).join("");
+}
+function renderFilters(){
+  $("#filters").innerHTML=FILTERS.map(f=>{
+    const n=f==="All"?PRODUCTS.length:PRODUCTS.filter(p=>p.cat===f).length;
+    return `<button class="chip${f===activeFilter?' active':''}" data-filter="${f}">${f} (${n})</button>`;
+  }).join("");
+}
+function renderGrid(){
+  const q=($("#searchInput").value||"").trim().toLowerCase();
+  const list=PRODUCTS.filter(p=>(activeFilter==="All"||p.cat===activeFilter)&&(!q||(p.name+" "+p.benefit+" "+p.cat).toLowerCase().includes(q)));
+  $("#productGrid").innerHTML=list.length?list.map(cardHTML).join(""):`<p class="empty">No products match — try another word or category.</p>`;
+  $("#resultCount").textContent=`Showing ${list.length} of ${PRODUCTS.length} sample products${activeFilter!=="All"?" · "+activeFilter:""}${q?` · matching “${q}”`:""}`;
+}
+function cartTotal(){return Object.values(cart).reduce((a,b)=>a+b,0);}
+function updateCartUI(){
+  const n=cartTotal();
+  $("#cartCount").textContent=n; $("#stickyCount").textContent=n;
+  const box=$("#cartItems");
+  const ids=Object.keys(cart);
+  if(!ids.length){box.innerHTML=`<p class="cart-empty">Your bag is empty.<br>Add a few favourites — prices are shared on enquiry.</p>`;return;}
+  box.innerHTML=ids.map(id=>{
+    const p=PRODUCTS.find(x=>x.id==id);
+    return `<div class="cart-item"><img src="${U(p.img,200)}" alt="${p.name}">
+      <div class="ci-bd"><b>${p.name}</b><span>${p.cat} · Price on enquiry</span>
+      <div class="qty"><button data-dec="${id}" aria-label="Decrease">−</button><span>${cart[id]}</span><button data-inc="${id}" aria-label="Increase">+</button>
+      <button data-rem="${id}" style="border:none;background:none;cursor:pointer;color:#d6336c;font-size:12px;margin-left:6px">Remove</button></div></div></div>`;
+  }).join("");
+}
+function openCart(){ $("#cartDrawer").classList.add("open"); $("#cartOverlay").classList.add("open"); }
+function closeCart(){ $("#cartDrawer").classList.remove("open"); $("#cartOverlay").classList.remove("open"); }
+function openMenu(){ $("#slideMenu").classList.add("open"); $("#menuOverlay").classList.add("open"); $("#burger").setAttribute("aria-expanded","true"); }
+function closeMenu(){ $("#slideMenu").classList.remove("open"); $("#menuOverlay").classList.remove("open"); $("#burger").setAttribute("aria-expanded","false"); }
+
+document.addEventListener("click",e=>{
+  const add=e.target.closest("[data-add]");
+  if(add){const id=add.dataset.add; cart[id]=(cart[id]||0)+1; updateCartUI(); openCart(); return;}
+  const f=e.target.closest("[data-filter]");
+  if(f){activeFilter=f.dataset.filter; renderFilters(); renderGrid(); return;}
+  const cl=e.target.closest("[data-catlink]");
+  if(cl){activeFilter=cl.dataset.catlink; renderFilters(); renderGrid(); return;}
+  const inc=e.target.closest("[data-inc]"); if(inc){cart[inc.dataset.inc]++; updateCartUI(); return;}
+  const dec=e.target.closest("[data-dec]"); if(dec){const id=dec.dataset.dec; cart[id]--; if(cart[id]<=0) delete cart[id]; updateCartUI(); return;}
+  const rem=e.target.closest("[data-rem]"); if(rem){delete cart[rem.dataset.rem]; updateCartUI(); return;}
+});
+$("#searchInput").addEventListener("input",renderGrid);
+$("#burger").addEventListener("click",()=>$("#slideMenu").classList.contains("open")?closeMenu():openMenu());
+$("#menuClose").addEventListener("click",closeMenu);
+$("#menuOverlay").addEventListener("click",closeMenu);
+document.querySelectorAll(".slide-menu nav a").forEach(a=>a.addEventListener("click",closeMenu));
+$("#cartOpen").addEventListener("click",openCart);
+$("#stickyView").addEventListener("click",openCart);
+$("#cartClose").addEventListener("click",closeCart);
+$("#cartOverlay").addEventListener("click",closeCart);
+$("#enquireBtn").addEventListener("click",()=>window.open("https://www.facebook.com/jejuskyshop","_blank"));
+$("#searchToggle").addEventListener("click",()=>{document.getElementById("shop").scrollIntoView({behavior:"smooth"}); setTimeout(()=>$("#searchInput").focus(),600);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeMenu(); closeCart();}});
+renderCats(); renderBest(); renderFilters(); renderGrid(); updateCartUI();
+</script>
+</body>
+</html>
