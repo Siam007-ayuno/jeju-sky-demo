@@ -4,413 +4,415 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jeju Sky Shop — Korean Cosmetics &amp; Women's Fashion | Uttara, Dhaka</title>
-<meta name="description" content="Jeju Sky Shop — Korean cosmetics & skin care and women's fashion in Uttara, Dhaka. Real kurti photos from the shop; remaining products shown as samples; prices on enquiry. Visit us at RAK Tower, Jashim Uddin Road, Sector-3, Uttara.">
+<link rel="icon" href="assets/jeju-sky-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Jeju Sky Shop — Korean cosmetics & skin care and women's fashion in Uttara, Dhaka. Shop dresses, cosmetics, shoes, bags, body wash, innerwear and accessories. Cash on Delivery across Bangladesh. Prices on enquiry.">
 <style>
 :root{
-  --pink:#f06292; --pink-deep:#d6336c; --pink-soft:#fdeef3; --pink-pale:#fff5f8;
-  --cream:#fffaf6; --sky:#a8d8ea; --sky-soft:#eaf6fb; --ink:#2b2326; --muted:#7a6a70;
-  --line:#f2d9e2; --white:#fff; --serif:Georgia,"Times New Roman",serif; --sans:Arial,Helvetica,sans-serif;
+  --pink:#d6336c; --pink-dark:#b02455; --pink-soft:#fdeef3; --pink-pale:#fff5f8;
+  --cream:#fff; --page:#fdf9f7; --ink:#241a1e; --plum:#2b1d22; --muted:#7a6a70; --line:#efe3e8;
+  --green:#1e7d32; --amber-bg:#fff3cd; --amber-bd:#d9b96a; --amber-tx:#6b5316;
+  --sans:"Inter",Arial,Helvetica,sans-serif; --serif:"Playfair Display",Georgia,"Times New Roman",serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
-.eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
-.serif{font-family:var(--serif)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
-p{margin:0 0 14px}
-.btn{display:inline-block;text-decoration:none;background:var(--pink-deep);color:#fff;border:1px solid var(--pink-deep);padding:14px 26px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;border-radius:999px;cursor:pointer}
-.btn:hover{opacity:.88}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn.light{background:#fff;color:var(--pink-deep);border-color:#fff}
-.sample-note{display:inline-block;background:#fff3cd;border:1px solid #d9b96a;color:#6b5316;font-size:12px;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+h1,h2,h3{margin:0;line-height:1.2}
+p{margin:0 0 12px}
+button{font-family:var(--sans)}
+.btn{display:inline-block;text-decoration:none;background:var(--pink);color:#fff;border:1px solid var(--pink);padding:13px 26px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;border-radius:999px;cursor:pointer;text-align:center;transition:background .25s ease,transform .25s ease,box-shadow .25s ease;box-shadow:0 6px 18px rgba(214,51,108,.22)}
+.btn:hover{background:var(--pink-dark);border-color:var(--pink-dark);transform:translateY(-1px);box-shadow:0 10px 24px rgba(214,51,108,.28)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{border-color:var(--pink);color:var(--pink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:#333}
+.btn.block{width:100%}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.hidden{display:none!important}
+.view{display:none}
+.view.active{display:block}
 
-/* Announcement bar */
-.announce{background:var(--pink-deep);color:#fff;text-align:center;font-size:12px;letter-spacing:.08em;padding:9px 14px}
-.announce a{color:#fff}
+/* Top announcement bar */
+.announce{background:linear-gradient(90deg,#c2185b,var(--pink) 55%,#e7548a);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.06em;padding:10px 14px}
+.announce b{font-weight:700}
 
-/* Header — sticky */
-header{position:sticky;top:0;z-index:30;background:rgba(255,250,246,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
-.brand{text-decoration:none;line-height:1.05;white-space:nowrap;display:flex;align-items:center;gap:10px}
-.brand img{height:46px;width:46px;object-fit:cover;border-radius:12px;background:#fff}
-.visit-logo{height:84px;width:84px;object-fit:cover;border-radius:16px;background:#fff;margin-bottom:10px}
-.brand b{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.14em;color:var(--pink-deep)}
-.brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.34em;color:var(--muted);margin-top:2px}
-.nav-right{display:flex;align-items:center;gap:10px}
-.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;background:#fff;border:1px solid var(--line);border-radius:50%;cursor:pointer;font-size:19px;color:var(--ink);text-decoration:none}
-.cart-count{position:absolute;top:-4px;right:-4px;background:var(--pink-deep);color:#fff;font-size:11px;font-weight:700;min-width:20px;height:20px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px}
-.burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:var(--pink-deep);border:1px solid var(--pink-deep);border-radius:50%;cursor:pointer;padding:0}
-.burger span{display:block;width:20px;height:2px;background:#fff;transition:transform .25s ease,opacity .2s ease}
-.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* Header — Shopify/Amazon style: logo | search | icons */
+header.site{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.head-main{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;min-width:0}
+.brand img{height:44px;width:44px;object-fit:cover;border-radius:10px}
+.brand .bt{line-height:1.1}
+.brand .bt b{font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:.1em;color:var(--pink);white-space:nowrap}
+.brand .bt small{display:block;font-size:9px;letter-spacing:.28em;color:var(--muted);white-space:nowrap}
+.search-bar{flex:1;display:flex;min-width:0}
+.search-bar input{flex:1;min-width:0;height:46px;border:2px solid var(--pink);border-right:none;border-radius:999px 0 0 999px;padding:0 18px;font-size:14px;font-family:var(--sans);outline:none;background:#fff}
+.search-bar input:focus{box-shadow:0 0 0 3px rgba(214,51,108,.18)}
+.search-bar button{height:46px;background:var(--pink);color:#fff;border:2px solid var(--pink);border-radius:0 999px 999px 0;padding:0 20px;font-size:17px;cursor:pointer;flex-shrink:0}
+.head-icons{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.icon-btn{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:52px;height:auto;min-height:56px;background:none;border:none;border-radius:10px;cursor:pointer;font-size:20px;color:var(--ink);text-decoration:none;padding:5px 8px 4px;transition:background .2s ease}
+.icon-btn span.lbl{font-size:10px;letter-spacing:.04em;margin-top:1px}
+.icon-btn:hover{background:var(--pink-pale)}
+.count-badge{position:absolute;top:0;right:2px;background:var(--pink);color:#fff;font-size:11px;font-weight:700;min-width:19px;height:19px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #fff}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:var(--pink);border:1px solid var(--pink);border-radius:8px;cursor:pointer;padding:0;flex-shrink:0}
+.burger span{display:block;width:20px;height:2px;background:#fff}
+/* Category nav strip (Amazon-style) */
+.catnav{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.catnav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 8px}
+.catnav .wrap::-webkit-scrollbar{display:none}
+.catnav button,.catnav a{flex-shrink:0;background:none;border:none;color:var(--ink);font-size:13px;font-weight:500;padding:13px 14px;cursor:pointer;text-decoration:none;white-space:nowrap;border-radius:4px;transition:color .2s ease}
+.catnav button:hover,.catnav a:hover{background:var(--pink-pale);color:var(--pink)}
+.catnav button.active{color:var(--pink);font-weight:700;box-shadow:inset 0 -2px 0 var(--pink)}
 
-/* Slide-in menu */
-.menu-overlay{position:fixed;inset:0;background:rgba(43,35,38,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s ease}
-.menu-overlay.open{opacity:1;pointer-events:auto}
-.slide-menu{position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);background:#fff;z-index:41;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
-.slide-menu.open{transform:translateX(0)}
-.slide-menu header{position:static;background:#fff;border-bottom:1px solid var(--line)}
-.slide-menu .menu-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px}
-.slide-menu .menu-head b{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.12em;color:var(--pink-deep)}
-.slide-menu nav{display:flex;flex-direction:column;padding:10px 22px 22px;overflow-y:auto}
-.slide-menu nav a{text-decoration:none;padding:13px 0;border-bottom:1px solid var(--pink-pale);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
-.slide-menu nav a:hover{color:var(--pink-deep)}
-.menu-foot{margin-top:auto;padding:18px 22px;background:var(--pink-pale);font-size:13px;color:var(--muted)}
-.menu-foot a{color:var(--pink-deep);font-weight:700}
+/* Hero — real pink banner, NEVER cropped: width 100%, height auto, contain */
+.hero{background:var(--pink-pale)}
+.hero-img img{width:100%;height:auto;object-fit:contain;display:block;margin:0 auto}
+.hero-copy{background:#fff;border-bottom:1px solid var(--line);text-align:center;padding:44px 16px 46px}
+.hero-copy h1{font-family:var(--serif);font-weight:500;font-size:34px;margin:14px auto 14px;max-width:22ch}
+.hero-copy h1 em{color:var(--pink);font-style:italic}
+.hero-copy p{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:60ch;margin:0 auto 22px}
+.hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero-stats{display:flex;gap:14px 30px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-size:13px;color:var(--muted)}
+.hero-stats b{color:var(--ink);font-size:15px;font-family:var(--serif)}
 
-/* Hero — one strong image + short headline */
-.hero{background:linear-gradient(120deg,var(--pink-pale) 0%,#fff 55%,var(--sky-soft) 100%)}
-.hero-grid{display:grid;grid-template-columns:1fr;gap:0}
-.hero-copy{padding:44px 20px 36px;max-width:640px;margin:0 auto}
-.hero-copy h1{font-size:44px;margin:14px 0 16px}
-.hero-copy h1 em{color:var(--pink-deep);font-style:italic}
-.hero-copy p{color:var(--muted);font-size:16px;max-width:46ch}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 18px}
-.hero-meta{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px}
-.hero-meta b{color:var(--ink)}
-.hero-img{position:relative;min-height:0}
-.hero-img img{width:100%;height:auto;object-fit:contain;display:block}
-.hero-tag{margin:12px 16px 16px;background:#fff;border-radius:14px;padding:12px 16px;font-size:13px;box-shadow:0 6px 24px rgba(0,0,0,.12);display:inline-block}
-.hero-tag b{color:var(--pink-deep)}
+/* Trust badges */
+.trustbar{background:#fff;border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.trust-cell{padding:24px 14px;text-align:center;border-bottom:1px solid var(--pink-pale)}
+.trust-cell .ic{font-size:22px;width:54px;height:54px;border-radius:50%;background:var(--pink-soft);color:var(--pink);display:flex;align-items:center;justify-content:center;margin:0 auto}
+.trust-cell b{display:block;font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.02em;margin:10px 0 3px}
+.trust-cell span{font-size:12.5px;color:var(--muted)}
 
-/* Features strip (ishop structure, Jeju look) */
-.features{background:#fff;border-bottom:1px solid var(--line)}
-.features-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
-.feature{padding:22px 18px;text-align:center;border-bottom:1px solid var(--pink-pale)}
-.feature .ic{font-size:26px}
-.feature b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:8px 0 2px}
-.feature span{font-size:13px;color:var(--muted)}
+/* Sections */
+section.block{padding:52px 0 10px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:.01em}
+.sec-head p{color:var(--muted);margin:5px 0 0;font-size:14px;max-width:60ch}
+.sec-head .link{color:var(--pink);font-weight:600;font-size:13px;text-decoration:none;white-space:nowrap;border-bottom:1px solid var(--pink);padding-bottom:2px}
 
-/* Section headers */
-section{padding:56px 0}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
-.sec-head h2{font-size:34px}
-.sec-head p{color:var(--muted);margin:6px 0 0;max-width:56ch}
+/* Category tiles — clean shop style: image on top, label below */
+.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cat-tile{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;display:block;box-shadow:0 2px 10px rgba(36,26,30,.05);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.cat-tile:hover{border-color:var(--pink);box-shadow:0 16px 32px rgba(214,51,108,.14);transform:translateY(-3px)}
+.cat-tile img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cat-tile .cl{padding:14px 14px 16px}
+.cat-tile .cl b{font-family:var(--serif);font-weight:600;font-size:17px;display:block}
+.cat-tile .cl span{font-size:12.5px;color:var(--pink);font-weight:600;letter-spacing:.04em}
 
-/* Category tiles — primary nav, asymmetric */
-.cat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.cat-tile{position:relative;border-radius:18px;overflow:hidden;text-decoration:none;min-height:190px;display:block}
-.cat-tile img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .5s ease}
-.cat-tile:hover img{transform:scale(1.05)}
-.cat-tile .label{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(43,35,38,.72));color:#fff}
-.cat-tile .label b{font-family:var(--serif);font-weight:400;font-size:21px;display:block;line-height:1.1}
-.cat-tile .label span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
-.cat-tile.wide{grid-column:1/-1;min-height:220px}
-
-/* Product cards */
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
-.filters{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.filters::-webkit-scrollbar{display:none}
-.chip{flex-shrink:0;border:1px solid var(--line);background:#fff;color:var(--ink);padding:12px 18px;border-radius:999px;font-size:13px;cursor:pointer;min-height:44px}
-.chip:hover{border-color:var(--pink)}
-.chip.active{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff;font-weight:700}
-.search-box{flex:1;min-width:200px;position:relative}
-.search-box input{width:100%;padding:11px 14px 11px 38px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff;font-family:var(--sans)}
-.search-box::before{content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--muted)}
-.result-count{font-size:13px;color:var(--muted);width:100%}
-.trust-row{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
-.trust{flex:1;min-width:150px;background:var(--pink-soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
-.trust b{display:block;color:var(--pink-deep);font-size:13px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+/* Product grid — uniform Shopify-style cards */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:#fff;border:1px solid #f3e7ec;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;position:relative;box-shadow:0 2px 10px rgba(36,26,30,.04);transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.card:hover{border-color:#f3c6d6;box-shadow:0 18px 36px rgba(214,51,108,.14);transform:translateY(-4px)}
 .card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--pink-pale)}
-.card .ph img{width:100%;height:100%;object-fit:cover}
-.badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);color:var(--pink-deep);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.card .bd{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}
-.card .cat{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
-.card h3{font-size:18px;margin:6px 0 4px}
-.card .benefit{font-size:13px;color:var(--muted);margin-bottom:10px;flex:1}
-.card .price{font-size:14px;font-weight:700;margin-bottom:12px}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .ph img{transform:scale(1.06)}
+.badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.96);color:var(--pink);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.badge.sample{background:var(--amber-bg);border:1px solid var(--amber-bd);color:var(--amber-tx)}
+.heart-btn{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.96);font-size:17px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08);transition:transform .2s ease,color .2s ease}
+.heart-btn:hover{transform:scale(1.08)}
+.heart-btn.on{color:var(--pink);border-color:var(--pink)}
+.card .bd{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+.card .cat{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.card h3{font-family:var(--serif);font-size:17px;font-weight:600;margin:6px 0 5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:46px}
+.card .benefit{font-size:12.5px;color:var(--muted);margin-bottom:10px;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .price{font-size:14px;font-weight:600;margin-bottom:12px;letter-spacing:.02em}
 .card .price span{font-weight:400;color:var(--muted);font-size:12px}
-.add-btn{width:100%;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:12px;border-radius:999px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;cursor:pointer}
-.add-btn:hover{background:var(--pink-deep);border-color:var(--pink-deep)}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+.add-btn{width:100%;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:12px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:background .25s ease,transform .25s ease}
+.add-btn:hover{background:var(--pink);border-color:var(--pink);transform:translateY(-1px)}
+.add-btn.added{background:var(--green);border-color:var(--green)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:44px 10px;background:#fff;border:1px solid var(--line);border-radius:12px}
 
-/* Best sellers — horizontal scroll strip */
-.best{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.best-strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.best-strip .card{min-width:250px;max-width:250px;scroll-snap-align:start}
+/* Shop toolbar */
+.toolbar{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px;box-shadow:0 2px 10px rgba(36,26,30,.04)}
+.toolbar select{height:42px;border:1px solid var(--line);border-radius:999px;padding:0 12px;font-size:13.5px;background:#fff;font-family:var(--sans);max-width:100%}
+.toolbar .spacer{flex:1}
+.result-count{font-size:13px;color:var(--muted);width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:999px;font-size:13px;cursor:pointer;min-height:38px;transition:all .2s ease}
+.chip:hover{border-color:var(--pink);color:var(--pink)}
+.chip.active{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600;box-shadow:0 4px 12px rgba(214,51,108,.25)}
 
-/* Editorial banner */
-.banner{background:var(--pink-deep);color:#fff;border-radius:22px;padding:40px 28px;display:grid;gap:8px;overflow:hidden;position:relative}
-.banner h2{font-size:32px;color:#fff}
-.banner p{color:rgba(255,255,255,.88);max-width:52ch}
-.banner .btn{justify-self:start;margin-top:10px}
+/* Promo banner */
+.banner{background:linear-gradient(120deg,#c2185b,var(--pink) 55%,#e7548a);color:#fff;border-radius:20px;padding:44px 32px;margin:30px 0 8px;box-shadow:0 18px 40px rgba(214,51,108,.22)}
+.banner h2{font-family:var(--serif);font-weight:500;font-size:30px}
+.banner p{color:rgba(255,255,255,.9);max-width:56ch;margin:10px 0 16px}
+.banner .btn{background:#fff;color:var(--pink);border-color:#fff}
 
-/* UGC gallery */
-.ugc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.ugc-grid a{border-radius:14px;overflow:hidden;aspect-ratio:1;display:block}
-.ugc-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
-.ugc-grid a:hover img{transform:scale(1.06)}
+/* UGC */
+.ugc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ugc-grid a{border-radius:10px;overflow:hidden;aspect-ratio:1;display:block}
+.ugc-grid img{width:100%;height:100%;object-fit:cover}
 
-/* Visit the shop */
-.visit{background:var(--sky-soft)}
-.visit-grid{display:grid;gap:26px}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
-.visit-card h3{font-size:24px;margin-bottom:10px}
-.visit-card address{font-style:normal;color:var(--muted);margin-bottom:16px}
+/* Visit + footer */
+.visit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;margin:30px 0 8px;box-shadow:0 4px 20px rgba(36,26,30,.05)}
+.visit-grid{display:grid;gap:20px}
+.visit-card h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:8px}
+.visit-card address{font-style:normal;color:var(--muted);margin-bottom:14px}
 .visit-card .row{margin-bottom:8px;font-size:14px}
-.visit-card .row b{color:var(--pink-deep)}
+.visit-card .row b{color:var(--pink)}
+footer{background:var(--plum);color:#d8c9ce;padding:60px 0 120px;margin-top:48px}
+.foot-grid{display:grid;gap:26px}
+footer h4{font-family:var(--serif);font-weight:500;font-size:20px;color:#fff;margin:0 0 14px;letter-spacing:.12em}
+footer a{color:#d8c9ce;text-decoration:none;display:block;padding:4px 0;font-size:14px}
+footer a:hover{color:#fff}
+footer .fine{font-size:12px;color:#9a8890;margin-top:26px;border-top:1px solid #453a3e;padding-top:16px}
 
-/* Footer */
-footer{background:var(--ink);color:#e8dfe2;padding:48px 0 90px}
-.foot-grid{display:grid;gap:28px}
-footer h4{font-family:var(--serif);font-weight:400;font-size:20px;color:#fff;margin:0 0 12px;letter-spacing:.1em}
-footer a{color:#e8dfe2;text-decoration:none;display:block;padding:4px 0;font-size:14px}
-footer a:hover{color:var(--pink)}
-footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #453a3e;padding-top:18px}
+/* Product detail view */
+.crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
+.crumb button{background:none;border:none;color:var(--pink);cursor:pointer;font-size:13px;padding:0;font-weight:700}
+.pd{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;margin-top:14px;display:grid;gap:28px;box-shadow:0 4px 20px rgba(36,26,30,.05)}
+.pd-gallery .main{border-radius:12px;overflow:hidden;background:var(--pink-pale);aspect-ratio:4/5}
+.pd-gallery .main img{width:100%;height:100%;object-fit:cover}
+.pd-thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.pd-thumbs button{width:72px;height:90px;padding:0;border:2px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;background:#fff}
+.pd-thumbs button.on{border-color:var(--pink)}
+.pd-thumbs img{width:100%;height:100%;object-fit:cover}
+.pd-info .cat{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.pd-info h1{font-family:var(--serif);font-weight:500;font-size:30px;margin:10px 0 10px;line-height:1.25}
+.pd-info .price{font-size:19px;font-weight:700;margin:6px 0 12px}
+.pd-info .price span{font-weight:400;color:var(--muted);font-size:13px}
+.photo-note{display:inline-block;background:var(--pink-soft);border:1px solid var(--line);color:var(--ink);font-size:12.5px;padding:7px 12px;border-radius:999px;margin-bottom:12px}
+.photo-note.sample-note{background:var(--amber-bg);border-color:var(--amber-bd);color:var(--amber-tx)}
+.pd-info .desc{color:var(--muted);font-size:14.5px}
+.qty-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.qty button{width:44px;height:46px;border:none;background:#fff;cursor:pointer;font-size:18px;transition:background .2s ease}
+.qty button:hover{background:var(--pink-pale)}
+.qty span{min-width:40px;text-align:center;font-weight:700}
+.pd-actions{display:flex;gap:10px;flex-wrap:wrap}
+.pd-actions .btn{flex:1;min-width:150px}
+.pd-meta{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;font-size:13.5px;color:var(--muted)}
+.pd-meta div{margin-bottom:6px}
+.pd-meta b{color:var(--ink)}
+
+/* Checkout */
+.steps{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}
+.step{flex:1;min-width:110px;text-align:center;font-size:12.5px;color:var(--muted);border-top:3px solid var(--line);padding-top:8px}
+.step.on{color:var(--pink);border-color:var(--pink);font-weight:700}
+.co-grid{display:grid;gap:16px}
+.co-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 2px 12px rgba(36,26,30,.04)}
+.co-card h2{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:14px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;height:46px;border:1px solid var(--line);border-radius:10px;padding:0 14px;font-size:14px;font-family:var(--sans);transition:border-color .2s ease,box-shadow .2s ease}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px rgba(214,51,108,.15)}
+.field textarea{height:auto;min-height:84px;padding:10px 12px;resize:vertical}
+.field .err{color:#c62828;font-size:12px;margin-top:4px;display:none}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#c62828}
+.field.invalid .err{display:block}
+.pay-opts{display:grid;gap:10px}
+.pay-opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:12px;cursor:pointer}
+.pay-opt:has(input:checked){border-color:var(--pink);background:var(--pink-pale)}
+.pay-opt b{display:block;font-size:14px}
+.pay-opt span{font-size:12.5px;color:var(--muted)}
+.summary-line{display:flex;justify-content:space-between;font-size:14px;padding:7px 0;border-bottom:1px solid var(--pink-pale)}
+.summary-line.total{font-weight:700;font-size:16px;border-bottom:none;padding-top:12px}
+.co-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--pink-pale)}
+.co-item img{width:56px;height:70px;object-fit:cover;border-radius:8px}
+.co-item b{font-size:13.5px;display:block}
+.co-item span{font-size:12.5px;color:var(--muted)}
+.demo-note{background:#fff8e1;border:1px solid #f0d98c;color:#6b5316;border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:14px}
+.confirm{text-align:center;padding:40px 20px}
+.confirm .tick{font-size:56px;color:var(--green)}
+.confirm h1{font-family:var(--serif);font-weight:400;font-size:30px;margin:10px 0}
+.order-no{display:inline-block;background:var(--pink-soft);border:1px dashed var(--pink);border-radius:10px;padding:10px 18px;font-weight:700;margin:12px 0 18px}
 
 /* Cart drawer */
-.cart-overlay{position:fixed;inset:0;background:rgba(43,35,38,.45);z-index:50;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.cart-overlay{position:fixed;inset:0;background:rgba(26,26,26,.45);z-index:50;opacity:0;pointer-events:none;transition:opacity .25s ease}
 .cart-overlay.open{opacity:1;pointer-events:auto}
-.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,92vw);background:#fff;z-index:51;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,94vw);background:#fff;z-index:51;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
 .cart-drawer.open{transform:translateX(0)}
-.cart-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.cart-head{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
 .cart-head b{font-family:var(--serif);font-weight:400;font-size:20px}
-.cart-items{flex:1;overflow-y:auto;padding:14px 20px}
+.cart-items{flex:1;overflow-y:auto;padding:10px 20px}
 .cart-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--pink-pale)}
-.cart-item img{width:64px;height:80px;object-fit:cover;border-radius:10px}
-.cart-item .ci-bd{flex:1}
+.cart-item img{width:64px;height:80px;object-fit:cover;border-radius:8px;cursor:pointer}
+.cart-item .ci-bd{flex:1;min-width:0}
 .cart-item .ci-bd b{font-size:14px;display:block}
 .cart-item .ci-bd span{font-size:12px;color:var(--muted)}
-.qty{display:inline-flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap;row-gap:6px}
-.qty button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:16px;line-height:1}
+.qty-sm{display:inline-flex;align-items:center;gap:8px;margin-top:8px}
+.qty-sm button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px}
 .cart-empty{text-align:center;color:var(--muted);padding:50px 10px}
-.cart-foot{border-top:1px solid var(--line);padding:18px 20px;background:var(--pink-pale)}
-.cart-foot .total{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
-.cart-foot .gift{font-size:13px;color:var(--muted);margin-bottom:14px}
-.cart-foot .btn{width:100%;text-align:center}
+.cart-foot{border-top:1px solid var(--line);padding:16px 20px;background:var(--pink-pale)}
+.cart-foot .total{display:flex;justify-content:space-between;font-size:15px;margin-bottom:4px}
+.cart-foot .gift{font-size:12.5px;color:var(--muted);margin-bottom:12px}
 .close-x{background:none;border:none;font-size:22px;cursor:pointer;color:var(--ink);padding:4px 8px}
 
-/* Sticky mobile bag bar */
-.sticky-bag{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:35;background:var(--ink);color:#fff;border-radius:999px;padding:6px 6px 6px 18px;align-items:center;justify-content:space-between;box-shadow:0 10px 30px rgba(0,0,0,.28)}
-.sticky-bag span{font-size:13px}
-.sticky-bag .btn{padding:10px 20px}
+/* Slide-in menu */
+.menu-overlay{position:fixed;inset:0;background:rgba(26,26,26,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.menu-overlay.open{opacity:1;pointer-events:auto}
+.slide-menu{position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);background:#fff;z-index:61;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
+.slide-menu.open{transform:translateX(0)}
+.slide-menu .menu-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line)}
+.slide-menu .menu-head b{font-family:var(--serif);font-weight:400;font-size:19px;letter-spacing:.1em;color:var(--pink)}
+.slide-menu nav{display:flex;flex-direction:column;padding:10px 22px;overflow-y:auto}
+.slide-menu nav a,.slide-menu nav button{text-align:left;background:none;border:none;text-decoration:none;padding:13px 0;border-bottom:1px solid var(--pink-pale);font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
+.menu-foot{margin-top:auto;padding:18px 22px;background:var(--pink-pale);font-size:13px;color:var(--muted)}
+.menu-foot a{color:var(--pink);font-weight:700}
 
-.desktop-nav{display:none}
-@media(max-width:480px){
-  .brand b{font-size:18px;letter-spacing:.08em}
-  .brand img{height:34px;width:34px;border-radius:9px}
-  .brand small{font-size:8px;letter-spacing:.12em}
-  .icon-btn,.burger{width:40px;height:40px}
-  .nav-right{gap:8px}
-  .wrap{padding:0 14px}
-  .hero-copy{padding:36px 14px 30px}
-  .hero-copy h1{font-size:36px}
-  .sec-head h2{font-size:28px}
-  section{padding:44px 0}
-  .card h3{font-size:16px}
-  .card .benefit{font-size:12px}
-  .card .price{font-size:13px}
-  .add-btn{padding:12px 8px;font-size:11px;min-height:44px}
-  .cat-tile .label b{font-size:18px}
-  .sticky-bag{left:10px;right:10px;bottom:10px}
-}
-@media(max-width:380px){
-  .brand b{font-size:17px}
-  .brand img{height:30px;width:30px}
-  .brand small{font-size:7px;letter-spacing:.1em}
+/* Sticky mobile bag bar */
+.sticky-bag{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:35;background:var(--plum);color:#fff;border-radius:999px;padding:7px 7px 7px 20px;align-items:center;justify-content:space-between;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+.sticky-bag span{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky-bag .btn{padding:10px 18px;white-space:nowrap;box-shadow:none}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:13.5px;z-index:80;opacity:0;pointer-events:none;transition:all .25s ease;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media(max-width:640px){
+  .brand .bt b{font-size:17px;letter-spacing:.06em}
+  .brand img{height:36px;width:36px}
+  .brand .bt small{font-size:8px;letter-spacing:.14em}
+  .head-main{flex-wrap:wrap;gap:10px}
+  .search-bar{order:3;flex-basis:100%}
+  .icon-btn span.lbl{display:none}
+  .icon-btn{min-width:42px;height:42px}
+  .hero-copy h1{font-size:28px}
+  .sec-head h2{font-size:23px}
+  section.block{padding:26px 0 4px}
+  .card h3{font-size:14px;min-height:36px}
+  .pd-info h1{font-size:24px}
 }
 @media(min-width:700px){
-  .hero-grid{grid-template-columns:1.05fr 1fr}
-  .hero-img{align-self:center}
-  .hero-copy{padding:70px 40px}
-  .hero-copy h1{font-size:56px}
-  .features-grid{grid-template-columns:repeat(4,1fr)}
-  .feature{border-bottom:none;border-right:1px solid var(--pink-pale)}
-  .feature:last-child{border-right:none}
+  .wrap{padding:0 24px}
+  .trust-grid{grid-template-columns:repeat(4,1fr)}
+  .trust-cell{border-bottom:none;border-right:1px solid var(--pink-pale)}
+  .trust-cell:last-child{border-right:none}
   .cat-grid{grid-template-columns:repeat(4,1fr)}
-  .cat-tile{min-height:230px}
-  .cat-tile.wide{grid-column:auto;min-height:230px}
-  .cat-tile:first-child{grid-column:span 2;grid-row:span 2;min-height:474px}
   .grid{grid-template-columns:repeat(3,1fr)}
   .ugc-grid{grid-template-columns:repeat(6,1fr)}
   .visit-grid{grid-template-columns:1.1fr 1fr}
   .foot-grid{grid-template-columns:2fr 1fr 1fr}
+  .pd{grid-template-columns:1fr 1fr}
+  .co-grid{grid-template-columns:1.6fr 1fr;align-items:start}
   .sticky-bag{display:none}
   footer{padding-bottom:48px}
+  .toast{bottom:30px}
 }
 @media(min-width:1024px){
   .grid{grid-template-columns:repeat(4,1fr)}
-  .hero-copy h1{font-size:64px}
-  .wrap{padding:0 28px}
-  .desktop-nav{display:flex;gap:24px;align-items:center}
-  .desktop-nav a{text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
-  .desktop-nav a:hover{color:var(--pink-deep)}
-  .card{transition:transform .3s ease,box-shadow .3s ease}
-  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(214,51,108,.14)}
-  .card .ph img{transition:transform .5s ease}
-  .card:hover .ph img{transform:scale(1.06)}
-  .cat-tile{transition:box-shadow .3s ease}
-  .cat-tile:hover{box-shadow:0 14px 30px rgba(214,51,108,.16)}
+  .hero-copy h1{font-size:40px}
+  .card{transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-3px)}
 }
+::selection{background:var(--pink);color:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
 </style>
 </head>
 <body>
 
-<div class="announce">Visit our Uttara shop — Shop-108 &amp; 109, RAK Tower, Jashim Uddin Road, Sector-3, Uttara, Dhaka &nbsp;·&nbsp; Authentic Korean cosmetics, in store now</div>
+<div class="announce"><b>Cash on Delivery</b> across Bangladesh &nbsp;·&nbsp; Authentic Korean products &nbsp;·&nbsp; Visit our Uttara shop — RAK Tower, Sector-3</div>
 
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top"><img src="assets/jeju-sky-logo.jpg" alt="The Jeju Sky — Jeju Sky Shop logo"><span><b>JEJU SKY SHOP</b><small>KOREAN COSMETICS &amp; SKIN CARE</small></span></a>
-    <nav class="desktop-nav" aria-label="Main menu">
-      <a href="#categories">Categories</a>
-      <a href="#best">Best Sellers</a>
-      <a href="#shop">Shop All</a>
-      <a href="#visit">Visit the Shop</a>
-    </nav>
-    <div class="nav-right">
-      <button class="icon-btn" id="searchToggle" aria-label="Search" title="Search">⌕</button>
-      <button class="icon-btn" id="cartOpen" aria-label="Open shopping bag">🛍<span class="cart-count" id="cartCount">0</span></button>
-      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<header class="site">
+  <div class="wrap head-main">
+    <a class="brand" href="#" data-nav="home"><img src="assets/jeju-sky-logo.jpg" alt="Jeju Sky Shop logo"><span class="bt"><b>JEJU SKY SHOP</b><small>KOREAN COSMETICS &amp; FASHION</small></span></a>
+    <form class="search-bar" id="searchForm" role="search">
+      <input type="search" id="headerSearch" placeholder="Search dresses, lipstick, bags, shoes…" aria-label="Search products" autocomplete="off">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <div class="head-icons">
+      <button class="icon-btn" id="wishOpen" aria-label="Open wishlist">♡<span class="count-badge hidden" id="wishCount">0</span><span class="lbl">Wishlist</span></button>
+      <button class="icon-btn" id="cartOpen" aria-label="Open shopping bag">🛍<span class="count-badge" id="cartCount">0</span><span class="lbl">Bag</span></button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
+  <nav class="catnav" aria-label="Shop by category"><div class="wrap" id="catNav"></div></nav>
 </header>
 
 <div class="menu-overlay" id="menuOverlay"></div>
 <aside class="slide-menu" id="slideMenu" aria-label="Site menu">
   <div class="menu-head"><b>JEJU SKY SHOP</b><button class="close-x" id="menuClose" aria-label="Close menu">✕</button></div>
   <nav>
-    <a href="#top">Home</a>
-    <a href="#categories">Shop by Category</a>
-    <a href="#best">Best Sellers</a>
-    <a href="#shop">Shop All</a>
-    <a href="#social">Follow Us</a>
-    <a href="#visit">Visit the Shop</a>
-    <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Facebook — Jeju Sky Shop ↗</a>
+    <a href="#" data-nav="home">Home</a>
+    <a href="#" data-nav="shop">Shop All</a>
+    <button type="button" data-nav="wishlist">♡ My Wishlist</button>
+    <a href="#" data-nav="visit">Visit the Shop</a>
+    <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Facebook — @jejuskyshop ↗</a>
+    <a href="https://thejejusky.com" target="_blank" rel="noopener">Website — thejejusky.com ↗</a>
   </nav>
-  <div class="menu-foot">Jeju Sky Shop — Korean Cosmetics &amp; Skin Care<br>Shop-108 &amp; 109, RAK Tower, Jashim Uddin Road, Sector-3, Uttara, Dhaka<br><a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a></div>
+  <div class="menu-foot">Jeju Sky Shop — Korean Cosmetics &amp; Skin Care<br>Shop-108 &amp; 109, RAK Tower, Jashim Uddin Road, Sector-3, Uttara, Dhaka<br><a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a> · 4,023 followers</div>
 </aside>
 
 <main id="top">
 
-<!-- HERO — one strong image + short headline -->
-<section class="hero" style="padding:0">
-  <div class="hero-grid">
+<!-- ============ HOME VIEW ============ -->
+<div class="view active" id="view-home">
+  <section class="hero">
+    <div class="hero-img"><img src="assets/real/hero.jpg" fetchpriority="high" alt="Jeju Sky Shop — beauty editorial banner"></div>
     <div class="hero-copy">
-      <span class="eyebrow">Uttara · Dhaka — Opened 28 August 2026</span>
+      <span class="eyebrow">Uttara · Dhaka — Korean Cosmetics &amp; Women's Fashion</span>
       <h1>Beauty from <em>Jeju Island</em>, now in Uttara.</h1>
-      <p>Korean cosmetics &amp; skin care, women's dresses, shoes, bags and more — everything under one roof, at our pink little shop in Uttara.</p>
+      <p>Korean cosmetics &amp; skin care, women's dresses, shoes, bags and more — everything under one roof, at our pink shop in Uttara. Prices on enquiry.</p>
       <div class="hero-cta">
-        <a class="btn" href="#shop">Shop the Collection</a>
-        <a class="btn ghost" href="#visit">Visit the Shop</a>
+        <button class="btn" data-nav="shop">Shop the Collection →</button>
+        <button class="btn ghost" data-nav="visit">Visit the Shop</button>
       </div>
-      <div class="hero-meta">
-        <span><b>4,023</b> followers on Facebook</span>
+      <div class="hero-stats">
+        <span><b>4,023</b> Facebook followers</span>
+        <span><b>62</b> products in store</span>
         <span><b>Cash on Delivery</b> across Bangladesh</span>
-        <span><b>Authentic</b> Korean products</span>
       </div>
     </div>
-    <div class="hero-img">
-      <img src="assets/real/hero.jpg" fetchpriority="high" alt="Editorial beauty portrait — Jeju Sky Shop">
-      <div class="hero-tag"><b>New in store</b><br>New Korean arrivals, now in Uttara</div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- FEATURES STRIP -->
-<div class="features">
-  <div class="wrap features-grid">
-    <div class="feature"><div class="ic">✦</div><b>Authentic Korean Products</b><span>Genuine cosmetics &amp; skin care</span></div>
-    <div class="feature"><div class="ic">◈</div><b>Cash on Delivery</b><span>Pay when your order arrives</span></div>
-    <div class="feature"><div class="ic">✈</div><b>Delivery Across Bangladesh</b><span>From our Uttara shop to your door</span></div>
-    <div class="feature"><div class="ic">↺</div><b>Easy Exchange</b><span>Simple, friendly in-store exchange</span></div>
-  </div>
-</div>
+  <div class="trustbar"><div class="wrap trust-grid">
+    <div class="trust-cell"><div class="ic">✦</div><b>Authentic Korean Products</b><span>Genuine cosmetics &amp; skin care</span></div>
+    <div class="trust-cell"><div class="ic">◈</div><b>Cash on Delivery</b><span>Pay when your order arrives</span></div>
+    <div class="trust-cell"><div class="ic">✈</div><b>Delivery Across Bangladesh</b><span>From our Uttara shop to your door</span></div>
+    <div class="trust-cell"><div class="ic">↺</div><b>Easy Exchange</b><span>Simple, friendly in-store exchange</span></div>
+  </div></div>
 
-<!-- SHOP BY CATEGORY -->
-<section id="categories">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2><p>From Korean skin care to dresses, shoes, bags and accessories — tap a category to shop it.</p></div>
-    </div>
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2><p>Tap a category to shop it — dresses, cosmetics, shoes, bags and more.</p></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">View all products →</button></div>
     <div class="cat-grid" id="catGrid"></div>
-  </div>
-</section>
+  </div></section>
 
-<!-- BEST SELLERS -->
-<section class="best" id="best">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow">Most Loved</span><h2>Best sellers</h2><p>The pieces our customers keep coming back for — with a quick note on why they love them.</p></div>
-      <a class="btn ghost" href="#shop">View All →</a>
-    </div>
-    <div class="best-strip" id="bestStrip"></div>
-  </div>
-</section>
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Most Loved</span><h2>Best sellers</h2><p>The pieces our customers keep coming back for.</p></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">View all →</button></div>
+    <div class="grid" id="bestGrid"></div>
+  </div></section>
 
-<!-- SHOP ALL -->
-<section id="shop">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow">The Collection</span><h2>Shop all</h2><p>Real photos from our shop, plus samples for illustration — ask us on Facebook or in store for today's price and availability.</p></div>
-    </div>
-    <div class="toolbar">
-      <div class="filters" id="filters"></div>
-      <div class="search-box"><input type="search" id="searchInput" placeholder="Search dress, perfume, earrings…" aria-label="Search products"></div>
-      <div class="result-count" id="resultCount"></div>
-    </div>
-    <div class="trust-row">
-      <div class="trust"><b>✓ Authentic Korean products</b> Genuine, sourced with care</div>
-      <div class="trust"><b>✓ Cash on Delivery</b> Pay at your doorstep</div>
-      <div class="trust"><b>✓ Delivery across Bangladesh</b> From Uttara to anywhere</div>
-      <div class="trust"><b>✓ Easy exchange</b> In store, no fuss</div>
-    </div>
-    <div class="grid" id="productGrid"></div>
-  </div>
-</section>
-
-<!-- EDITORIAL BANNER -->
-<section style="padding-top:0">
-  <div class="wrap">
+  <section class="block"><div class="wrap">
     <div class="banner">
       <span class="eyebrow" style="color:#ffd9e6">New Season · In Store Now</span>
       <h2>Fresh arrivals, in store now.</h2>
       <p>New Korean skin care, new dresses, new bags — walk into our pink shop in Uttara and see what's new this week, or message us on Facebook.</p>
-      <a class="btn light" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message Us on Facebook →</a>
+      <button class="btn" style="background:#fff;color:var(--pink);border-color:#fff" onclick="window.open('https://www.facebook.com/jejuskyshop','_blank')">Message Us on Facebook →</button>
     </div>
-  </div>
-</section>
+  </div></section>
 
-<!-- SOCIAL / UGC GALLERY -->
-<section id="social" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow">Follow Along</span><h2>@jejuskyshop on Facebook</h2><p>Shop tours, new arrivals and everyday favourites from our Uttara shop. Follow us for the latest drops.</p></div>
-      <a class="btn ghost" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Follow on Facebook ↗</a>
-    </div>
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Just In</span><h2>New arrivals</h2><p>The newest pieces added to the shop.</p></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">Shop all →</button></div>
+    <div class="grid" id="newGrid"></div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Follow Along</span><h2>@jejuskyshop on Facebook</h2><p>Shop tours, new arrivals and everyday favourites from our Uttara shop.</p></div><a class="link" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Follow on Facebook ↗</a></div>
     <div class="ugc-grid">
-      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-1.jpg" alt="Makeup favourites"></a>
-      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-2.jpg" alt="Pretty in pink"></a>
-      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-3.jpg" alt="Beauty look"></a>
-      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-4.jpg" alt="Everyday glow"></a>
-      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-5.jpg" alt="Shopping day"></a>
-      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-6.jpg" alt="Fashion favourite"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-1.jpg" alt="Makeup favourites" loading="lazy"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-2.jpg" alt="Pretty in pink" loading="lazy"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-3.jpg" alt="Beauty look" loading="lazy"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-4.jpg" alt="Everyday glow" loading="lazy"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-5.jpg" alt="Shopping day" loading="lazy"></a>
+      <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-6.jpg" alt="Fashion favourite" loading="lazy"></a>
     </div>
-  </div>
-</section>
+  </div></section>
 
-<!-- VISIT THE SHOP -->
-<section class="visit" id="visit">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow">Come Say Hello</span><h2>Visit the shop</h2><p>Our pink shop in Uttara — walk in, try things on, and ask us anything about Korean skin care.</p></div>
-    </div>
-    <div class="visit-grid">
+  <section class="block" id="visit"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Come Say Hello</span><h2>Visit the shop</h2><p>Our pink shop in Uttara — walk in, try things on, and ask us anything about Korean skin care.</p></div></div>
+    <div class="visit"><div class="visit-grid">
       <div class="visit-card">
-        <img class="visit-logo" src="assets/jeju-sky-logo.jpg" alt="The Jeju Sky — Jeju Sky Shop logo">
         <h3>Jeju Sky Shop</h3>
         <address>Shop-108 &amp; 109 (Ground Floor), RAK Tower,<br>Jashim Uddin Road, Sector-3, Uttara, Dhaka, Bangladesh</address>
-        <div class="row"><b>Facebook:</b> <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a></div>
-        <div class="row"><b>Opened:</b> 28 August 2026 — our grand opening</div>
+        <div class="row"><b>Facebook:</b> <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">facebook.com/jejuskyshop</a> (4,023 followers)</div>
+        <div class="row"><b>Website:</b> <a href="https://thejejusky.com" target="_blank" rel="noopener">thejejusky.com</a></div>
         <div class="row"><b>What we sell:</b> Korean cosmetics &amp; skin care, women's dresses &amp; tops, body wash, shoes, bags, innerwear, jewellery &amp; hair accessories</div>
         <p style="margin-top:14px"><a class="btn" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message Us on Facebook</a></p>
       </div>
-      <div class="visit-card" style="background:var(--pink-soft)">
+      <div class="visit-card" style="background:var(--pink-soft);border-radius:12px;padding:20px">
         <h3>Shopping with us</h3>
         <div class="row">✓ <b>Authentic Korean products</b> — genuine cosmetics &amp; skin care</div>
         <div class="row">✓ <b>Cash on Delivery</b> — pay when your order arrives</div>
@@ -418,9 +420,104 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
         <div class="row">✓ <b>Easy exchange</b> — simple, friendly, in store</div>
         <p style="margin-top:14px;color:var(--muted);font-size:14px">Prices are shared on enquiry — message us on Facebook or visit the shop for today's price and availability.</p>
       </div>
+    </div></div>
+  </div></section>
+</div>
+
+<!-- ============ SHOP VIEW ============ -->
+<div class="view" id="view-shop">
+  <section class="block"><div class="wrap">
+    <div class="crumb" style="padding-top:0"><button data-nav="home">Home</button> &nbsp;/&nbsp; <span id="shopCrumb">Shop All</span></div>
+    <div class="sec-head" style="margin-top:10px"><div><span class="eyebrow">The Collection</span><h2 id="shopTitle">Shop all</h2><p id="shopSub">Real photos from our shop, plus samples for illustration — ask us for today's price and availability.</p></div></div>
+    <div class="toolbar">
+      <div class="chips" id="filterChips"></div>
+      <select id="photoFilter" aria-label="Filter by photo type">
+        <option value="all">All photos</option>
+        <option value="real">Real shop photos only</option>
+        <option value="sample">Sample photos only</option>
+      </select>
+      <select id="sortSelect" aria-label="Sort products">
+        <option value="featured">Sort: Featured</option>
+        <option value="name-asc">Name: A to Z</option>
+        <option value="name-desc">Name: Z to A</option>
+        <option value="cat">Category</option>
+      </select>
+      <div class="result-count" id="resultCount"></div>
     </div>
+    <div class="grid" id="productGrid"></div>
+  </div></section>
+</div>
+
+<!-- ============ PRODUCT DETAIL VIEW ============ -->
+<div class="view" id="view-product">
+  <div class="wrap">
+    <div class="crumb"><button data-nav="home">Home</button> &nbsp;/&nbsp; <button id="pdCrumbCat">Shop</button> &nbsp;/&nbsp; <span id="pdCrumbName"></span></div>
+    <div id="pdWrap"></div>
+    <section class="block"><div class="sec-head"><div><h2>You may also like</h2></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">View all →</button></div>
+    <div class="grid" id="relatedGrid"></div></section>
   </div>
-</section>
+</div>
+
+<!-- ============ WISHLIST VIEW ============ -->
+<div class="view" id="view-wishlist">
+  <section class="block"><div class="wrap">
+    <div class="crumb" style="padding-top:0"><button data-nav="home">Home</button> &nbsp;/&nbsp; <span>My Wishlist</span></div>
+    <div class="sec-head" style="margin-top:10px"><div><span class="eyebrow">Saved for later</span><h2>My Wishlist <span id="wishTitleCount"></span></h2><p>Tap the heart on any product to save it here.</p></div></div>
+    <div class="grid" id="wishGrid"></div>
+  </div></section>
+</div>
+
+<!-- ============ CHECKOUT VIEW ============ -->
+<div class="view" id="view-checkout">
+  <section class="block"><div class="wrap">
+    <div class="crumb" style="padding-top:0"><button data-nav="home">Home</button> &nbsp;/&nbsp; <span>Checkout</span></div>
+    <div class="steps"><div class="step on">1 · Your Bag</div><div class="step on">2 · Delivery Details</div><div class="step">3 · Confirmation</div></div>
+    <div class="demo-note"><b>Demo checkout — no real order is placed and no payment is taken.</b> Fill in the form to see the full flow; your details stay in this browser only.</div>
+    <div class="co-grid">
+      <form class="co-card" id="checkoutForm" novalidate>
+        <h2>Delivery details</h2>
+        <div class="field" id="f-name"><label for="coName">Full name *</label><input id="coName" type="text" autocomplete="name" placeholder="e.g. Nusrat Jahan"><div class="err">Please enter your name.</div></div>
+        <div class="field" id="f-phone"><label for="coPhone">Phone number *</label><input id="coPhone" type="tel" autocomplete="tel" placeholder="e.g. 01XXXXXXXXX"><div class="err">Please enter a valid phone number (at least 11 digits).</div></div>
+        <div class="field" id="f-address"><label for="coAddress">Full delivery address *</label><textarea id="coAddress" placeholder="House, road, area, city"></textarea><div class="err">Please enter your delivery address.</div></div>
+        <div class="field" id="f-area"><label for="coArea">Delivery area *</label><select id="coArea"><option value="">Select delivery area…</option><option>Inside Dhaka</option><option>Outside Dhaka</option></select><div class="err">Please choose a delivery area.</div></div>
+        <h2 style="margin-top:22px">Payment method</h2>
+        <div class="pay-opts" role="radiogroup" aria-label="Payment method">
+          <label class="pay-opt"><input type="radio" name="pay" value="Cash on Delivery" checked><span><b>Cash on Delivery</b><span>Pay in cash when your order arrives.</span></span></label>
+          <label class="pay-opt"><input type="radio" name="pay" value="bKash"><span><b>bKash</b><span>Pay with bKash — payment details shared after order confirmation (demo).</span></span></label>
+          <label class="pay-opt"><input type="radio" name="pay" value="Nagad"><span><b>Nagad</b><span>Pay with Nagad — payment details shared after order confirmation (demo).</span></span></label>
+        </div>
+        <p style="font-size:12.5px;color:var(--muted);margin-top:14px">Delivery charge is confirmed on enquiry — no charge is shown here because no delivery charges are known yet.</p>
+        <button class="btn block" type="submit" style="margin-top:8px">Place Order — Demo →</button>
+      </form>
+      <div class="co-card">
+        <h2>Order summary</h2>
+        <div id="coSummary"></div>
+        <div class="summary-line total"><span>Total</span><span>Total on enquiry</span></div>
+        <p style="font-size:12.5px;color:var(--muted);margin-top:12px">Prices are shared on enquiry. The shop will confirm your total before delivery.</p>
+        <button class="btn ghost block" type="button" id="coBack">← Back to Shopping</button>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ CONFIRMATION VIEW ============ -->
+<div class="view" id="view-confirm">
+  <section class="block"><div class="wrap">
+    <div class="co-card confirm" style="max-width:640px;margin:0 auto">
+      <div class="tick">✓</div>
+      <span class="eyebrow">Demo Order Placed</span>
+      <h1>Thank you for your order!</h1>
+      <p style="color:var(--muted)">This is a <b>demo</b> — no real order was placed and no payment was taken.</p>
+      <div class="order-no">Order no: <span id="orderNo"></span></div>
+      <div id="confirmSummary" style="text-align:left;max-width:420px;margin:0 auto"></div>
+      <p style="color:var(--muted);font-size:14px;margin-top:16px">The shop will confirm your total (price on enquiry) and delivery before dispatch.</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <button class="btn" data-nav="shop">Continue Shopping</button>
+        <a class="btn ghost" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+  </div></section>
+</div>
 
 </main>
 
@@ -431,38 +528,39 @@ footer .fine{font-size:12px;color:#a08f95;margin-top:26px;border-top:1px solid #
         <h4>JEJU SKY SHOP</h4>
         <p style="color:#cbb9bf;font-size:14px;max-width:42ch">Korean Cosmetics &amp; Skin Care — a women's fashion &amp; beauty boutique in Uttara, Dhaka. Beauty from Jeju Island, now in Bangladesh.</p>
         <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Facebook — facebook.com/jejuskyshop ↗</a>
+        <a href="https://thejejusky.com" target="_blank" rel="noopener">Website — thejejusky.com ↗</a>
       </div>
       <div>
         <h4>Shop</h4>
-        <a href="#categories">Shop by Category</a>
-        <a href="#best">Best Sellers</a>
-        <a href="#shop">Shop All</a>
-        <a href="#visit">Visit the Shop</a>
+        <a href="#" data-nav="shop">Shop All</a>
+        <a href="#" data-nav="wishlist">My Wishlist</a>
+        <a href="#" data-nav="home">Best Sellers</a>
+        <a href="#" data-nav="visit">Visit the Shop</a>
       </div>
       <div>
         <h4>Visit</h4>
-        <a href="#visit">RAK Tower, Jashim Uddin Road</a>
-        <a href="#visit">Uttara, Dhaka</a>
+        <a href="#" data-nav="visit">RAK Tower, Jashim Uddin Road</a>
+        <a href="#" data-nav="visit">Sector-3, Uttara, Dhaka</a>
         <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Message on Facebook</a>
-        <a href="https://thejejusky.com" target="_blank" rel="noopener">Website — thejejusky.com ↗</a>
+        <a href="https://thejejusky.com" target="_blank" rel="noopener">thejejusky.com ↗</a>
       </div>
     </div>
-    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · Shop-108 &amp; 109, RAK Tower, Jashim Uddin Road, Sector-3, Uttara, Dhaka · Demo concept by ObsidianHQ. Logo: the shop's real logo from facebook.com/jejuskyshop. 34 of 62 products use the shop's real photos; remaining products shown as samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
+    <p class="fine">© 2026 Jeju Sky Shop — Korean Cosmetics &amp; Skin Care · Shop-108 &amp; 109, RAK Tower, Jashim Uddin Road, Sector-3, Uttara, Dhaka · Demo concept by ObsidianHQ. 38 of 62 products use the shop's real photos; remaining 24 products shown as samples for illustration; prices on enquiry. No prices, ratings or reviews are claimed.</p>
   </div>
 </footer>
 
-<!-- Sticky mobile bag bar -->
-<div class="sticky-bag" id="stickyBag"><span>🛍 <b id="stickyCount">0</b> item(s) in your bag</span><button class="btn" id="stickyView">View Bag</button></div>
+<div class="sticky-bag" id="stickyBag"><span>🛍 <b id="stickyCount">0</b> item(s) in your bag · Total on enquiry</span><button class="btn" id="stickyView">View Bag</button></div>
+<div class="toast" id="toast"></div>
 
-<!-- Cart drawer -->
 <div class="cart-overlay" id="cartOverlay"></div>
 <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
   <div class="cart-head"><b>Your Bag</b><button class="close-x" id="cartClose" aria-label="Close bag">✕</button></div>
   <div class="cart-items" id="cartItems"></div>
   <div class="cart-foot">
-    <div class="total"><span>Total</span><b>Price on enquiry</b></div>
-    <p class="gift">Prices are shared on enquiry — message us on Facebook or visit the shop for today's price and availability.</p>
-    <button class="btn" id="enquireBtn">Enquire on Facebook →</button>
+    <div class="total"><span>Total (<span id="cartFootCount">0</span> items)</span><b>Total on enquiry</b></div>
+    <p class="gift">Prices are shared on enquiry — the shop confirms your total before delivery.</p>
+    <button class="btn block" id="checkoutBtn">Checkout →</button>
+    <button class="btn ghost block" id="continueBtn" style="margin-top:8px">Continue Shopping</button>
   </div>
 </aside>
 
@@ -544,84 +642,277 @@ const CATS=[
 ];
 const BEST=[1,2,3,5,17,31];
 const FILTERS=["All","Dress","Cosmetics","Body Wash","Shoes","Bags","Innerwear","Accessories"];
-let activeFilter="All", cart={};
 
 const $=s=>document.querySelector(s);
+const $$=s=>document.querySelectorAll(s);
+const byId=id=>PRODUCTS.find(p=>p.id==id);
+let activeFilter="All", activeView="home", currentProduct=null, pdQty=1;
+let cart={}, wishlist=[];
+try{ cart=JSON.parse(localStorage.getItem("jeju_cart")||"{}")||{}; }catch(e){ cart={}; }
+try{ wishlist=JSON.parse(localStorage.getItem("jeju_wish")||"[]")||[]; }catch(e){ wishlist=[]; }
+function saveState(){ try{ localStorage.setItem("jeju_cart",JSON.stringify(cart)); localStorage.setItem("jeju_wish",JSON.stringify(wishlist)); }catch(e){} }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
+let toastTimer=null;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),2200); }
+
+/* ---------- Views ---------- */
+function showView(name){
+  activeView=name;
+  $$(".view").forEach(v=>v.classList.remove("active"));
+  const el=$("#view-"+name); if(el) el.classList.add("active");
+  window.scrollTo({top:0,behavior:"instant" in window?"instant":"auto"});
+  if(name==="wishlist") renderWishlist();
+  if(name==="checkout") renderCheckoutSummary();
+  closeMenu(); closeCart();
+}
+function goShop(cat){
+  if(cat){ activeFilter=cat; } 
+  $("#shopTitle").textContent = activeFilter==="All" ? "Shop all" : activeFilter;
+  $("#shopCrumb").textContent = activeFilter==="All" ? "Shop All" : activeFilter;
+  $("#shopSub").textContent = activeFilter==="All"
+    ? "Real photos from our shop, plus samples for illustration — ask us for today's price and availability."
+    : "Shop "+activeFilter+" — real photos from our shop, plus samples for illustration.";
+  renderChips(); renderGrid(); showView("shop");
+}
+
+/* ---------- Cards ---------- */
 function cardHTML(p){
-  return `<article class="card" data-cat="${p.cat}">
-    <div class="ph"><img src="${IMG(p)}" alt="${p.name}" loading="lazy">${p.local?"":'<span class="badge">Sample</span>'}</div>
-    <div class="bd"><span class="cat">${p.cat}</span><h3>${p.name}</h3>
-    <p class="benefit">${p.benefit}</p>
+  const wished=wishlist.includes(p.id);
+  return `<article class="card" data-open="${p.id}">
+    <div class="ph"><img src="${IMG(p)}" alt="${esc(p.name)}" loading="lazy">${p.local?"":'<span class="badge sample">Sample</span>'}
+    <button class="heart-btn${wished?" on":""}" data-wish="${p.id}" aria-label="Save to wishlist">${wished?"♥":"♡"}</button></div>
+    <div class="bd"><span class="cat">${p.cat}</span><h3>${esc(p.name)}</h3>
+    <p class="benefit">${esc(p.benefit)}</p>
     <p class="price">Price on enquiry <span>· ask us</span></p>
-    <button class="add-btn" data-add="${p.id}">Quick Add +</button></div></article>`;
+    <button class="add-btn" data-add="${p.id}">Add to Bag +</button></div></article>`;
 }
 function renderCats(){
-  $("#catGrid").innerHTML=CATS.map((c,i)=>{
+  $("#catGrid").innerHTML=CATS.map(c=>{
     const n=PRODUCTS.filter(p=>p.cat===c.name).length;
-    return `<a class="cat-tile${i===0?' wide':''}" href="#shop" data-catlink="${c.name}">
+    return `<a class="cat-tile" href="#" data-catlink="${c.name}">
       <img src="${c.local||U(c.img,800)}" alt="${c.label}" loading="lazy">
-      <span class="label"><span>Shop ${c.label}</span><b>${c.label}</b></span></a>`;
+      <span class="cl"><b>${c.label}</b><span>${n} product${n===1?"":"s"}</span></span></a>`;
   }).join("");
+  $("#catNav").innerHTML=`<button data-catnav="All" class="${activeFilter==="All"?"active":""}">All Products</button>`+
+    CATS.map(c=>`<button data-catnav="${c.name}" class="${activeFilter===c.name?"active":""}">${c.label}</button>`).join("")+
+    `<a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Facebook ↗</a>`;
 }
-function renderBest(){
-  $("#bestStrip").innerHTML=BEST.map(id=>cardHTML(PRODUCTS.find(p=>p.id===id))).join("");
-}
-function renderFilters(){
-  $("#filters").innerHTML=FILTERS.map(f=>{
+function renderBest(){ $("#bestGrid").innerHTML=BEST.map(id=>cardHTML(byId(id))).join(""); }
+function renderNew(){ const ids=PRODUCTS.slice(-8).map(p=>p.id); $("#newGrid").innerHTML=ids.map(id=>cardHTML(byId(id))).join(""); }
+function renderChips(){
+  const cats=["All",...CATS.map(c=>c.name)];
+  $("#filterChips").innerHTML=cats.map(f=>{
     const n=f==="All"?PRODUCTS.length:PRODUCTS.filter(p=>p.cat===f).length;
-    return `<button class="chip${f===activeFilter?' active':''}" data-filter="${f}">${f} (${n})</button>`;
+    return `<button class="chip${f===activeFilter?" active":""}" data-filter="${f}">${f} (${n})</button>`;
   }).join("");
+}
+function getFiltered(){
+  const q=($("#headerSearch").value||"").trim().toLowerCase();
+  const photo=$("#photoFilter").value;
+  const sort=$("#sortSelect").value;
+  let list=PRODUCTS.filter(p=>(activeFilter==="All"||p.cat===activeFilter)
+    &&(!q||(p.name+" "+p.benefit+" "+p.cat).toLowerCase().includes(q))
+    &&(photo==="all"||(photo==="real"?!!p.local:!p.local)));
+  if(sort==="name-asc") list=[...list].sort((a,b)=>a.name.localeCompare(b.name));
+  if(sort==="name-desc") list=[...list].sort((a,b)=>b.name.localeCompare(a.name));
+  if(sort==="cat") list=[...list].sort((a,b)=>a.cat.localeCompare(b.cat)||a.name.localeCompare(b.name));
+  return {list,q,photo};
 }
 function renderGrid(){
-  const q=($("#searchInput").value||"").trim().toLowerCase();
-  const list=PRODUCTS.filter(p=>(activeFilter==="All"||p.cat===activeFilter)&&(!q||(p.name+" "+p.benefit+" "+p.cat).toLowerCase().includes(q)));
+  const {list,q}=getFiltered();
   $("#productGrid").innerHTML=list.length?list.map(cardHTML).join(""):`<p class="empty">No products match — try another word or category.</p>`;
-  $("#resultCount").textContent=`Showing ${list.length} of ${PRODUCTS.length} products${activeFilter!=="All"?" · "+activeFilter:""}${q?` · matching “${q}”`:""}`;
+  const realN=list.filter(p=>p.local).length;
+  $("#resultCount").textContent=`Showing ${list.length} of ${PRODUCTS.length} products${activeFilter!=="All"?" · "+activeFilter:""}${q?` · matching “${q}”`:""} · ${realN} with real shop photos`;
 }
-function cartTotal(){return Object.values(cart).reduce((a,b)=>a+b,0);}
-function updateCartUI(){
+
+/* ---------- Product detail ---------- */
+function galleryFor(p){
+  const key=p.name.split("·")[0].trim();
+  const sibs=PRODUCTS.filter(x=>x.id!==p.id && x.name.split("·")[0].trim()===key);
+  const imgs=[p,...sibs.slice(0,3)];
+  return imgs;
+}
+function openProduct(id){
+  const p=byId(id); if(!p) return;
+  currentProduct=p; pdQty=1;
+  const gal=galleryFor(p);
+  const wished=wishlist.includes(p.id);
+  $("#pdCrumbCat").textContent=p.cat;
+  $("#pdCrumbName").textContent=p.name;
+  $("#pdWrap").innerHTML=`
+  <div class="pd">
+    <div class="pd-gallery">
+      <div class="main"><img id="pdMainImg" src="${IMG(gal[0])}" alt="${esc(p.name)}"></div>
+      ${gal.length>1?`<div class="pd-thumbs">${gal.map((g,i)=>`<button class="${i===0?"on":""}" data-thumb="${i}" aria-label="View photo ${i+1}"><img src="${IMG(g)}" alt="${esc(g.name)}"></button>`).join("")}</div>`:""}
+    </div>
+    <div class="pd-info">
+      <span class="cat">${p.cat}</span>
+      <h1>${esc(p.name)}</h1>
+      <p class="price">Price on enquiry <span>· ask us for today's price</span></p>
+      ${p.local?'<span class="photo-note">✓ Real photo from the shop</span>':'<span class="photo-note sample-note">Sample photo — for illustration only, not the shop\'s real product photo</span>'}
+      <p class="desc">${esc(p.benefit)}</p>
+      <p class="desc">Available at Jeju Sky Shop, Uttara — or order for Cash on Delivery across Bangladesh. The shop confirms price and availability on enquiry.</p>
+      <div class="qty-row"><span style="font-size:13px;font-weight:700">Quantity</span>
+        <span class="qty"><button id="pdDec" aria-label="Decrease quantity">−</button><span id="pdQty">1</span><button id="pdInc" aria-label="Increase quantity">+</button></span>
+        <button class="btn ghost" id="pdWish">${wished?"♥ Saved in Wishlist":"♡ Save to Wishlist"}</button>
+      </div>
+      <div class="pd-actions">
+        <button class="btn dark" id="pdAdd">Add to Bag</button>
+        <button class="btn" id="pdBuy">Buy Now →</button>
+      </div>
+      <div class="pd-meta">
+        <div>✓ <b>Authentic Korean products</b> — genuine, sourced with care</div>
+        <div>✓ <b>Cash on Delivery</b> across Bangladesh</div>
+        <div>✓ <b>Easy exchange</b> in store</div>
+        <div>Delivery charge: <b>on enquiry</b> — confirmed by the shop before delivery</div>
+      </div>
+    </div>
+  </div>`;
+  const rel=PRODUCTS.filter(x=>x.cat===p.cat && x.id!==p.id).slice(0,4);
+  $("#relatedGrid").innerHTML=rel.map(cardHTML).join("");
+  $("#pdWrap").dataset.gal=JSON.stringify(gal.map(g=>IMG(g)));
+  showView("product");
+}
+function setPdQty(n){ pdQty=Math.max(1,Math.min(99,n)); const el=$("#pdQty"); if(el) el.textContent=pdQty; }
+
+/* ---------- Wishlist ---------- */
+function toggleWish(id){
+  id=+id;
+  if(wishlist.includes(id)){ wishlist=wishlist.filter(x=>x!==id); toast("Removed from wishlist"); }
+  else { wishlist.push(id); toast("♥ Saved to wishlist"); }
+  saveState(); updateCounts(); renderGrid(); renderBest(); renderNew();
+  if(activeView==="wishlist") renderWishlist();
+  if(activeView==="product" && currentProduct && currentProduct.id===id){
+    const b=$("#pdWish"); if(b) b.textContent=wishlist.includes(id)?"♥ Saved in Wishlist":"♡ Save to Wishlist";
+  }
+}
+function renderWishlist(){
+  const list=wishlist.map(byId).filter(Boolean);
+  $("#wishTitleCount").textContent=list.length?`(${list.length})`:"";
+  $("#wishGrid").innerHTML=list.length?list.map(cardHTML).join(""):`<p class="empty">Your wishlist is empty.<br>Tap the ♡ on any product to save it here.</p>`;
+}
+
+/* ---------- Cart ---------- */
+function cartTotal(){ return Object.values(cart).reduce((a,b)=>a+b,0); }
+function addToBag(id,qty){
+  id=+id; qty=qty||1;
+  cart[id]=(cart[id]||0)+qty; saveState(); updateCartUI();
+  toast("Added to bag — "+byId(id).name);
+}
+function updateCounts(){
   const n=cartTotal();
   $("#cartCount").textContent=n; $("#stickyCount").textContent=n;
+  const w=wishlist.length;
+  $("#wishCount").textContent=w; $("#wishCount").classList.toggle("hidden",w===0);
+}
+function updateCartUI(){
+  updateCounts();
+  $("#cartFootCount").textContent=cartTotal();
   const box=$("#cartItems");
   const ids=Object.keys(cart);
-  if(!ids.length){box.innerHTML=`<p class="cart-empty">Your bag is empty.<br>Add a few favourites — prices are shared on enquiry.</p>`;return;}
+  if(!ids.length){ box.innerHTML=`<p class="cart-empty">Your bag is empty.<br>Add a few favourites — prices are shared on enquiry.</p>`; return; }
   box.innerHTML=ids.map(id=>{
-    const p=PRODUCTS.find(x=>x.id==id);
-    return `<div class="cart-item"><img src="${IMG(p)}" alt="${p.name}">
-      <div class="ci-bd"><b>${p.name}</b><span>${p.cat} · Price on enquiry</span>
-      <div class="qty"><button data-dec="${id}" aria-label="Decrease">−</button><span>${cart[id]}</span><button data-inc="${id}" aria-label="Increase">+</button>
-      <button data-rem="${id}" style="border:none;background:none;cursor:pointer;color:#d6336c;font-size:12px;margin-left:6px">Remove</button></div></div></div>`;
+    const p=byId(id);
+    return `<div class="cart-item"><img src="${IMG(p)}" alt="${esc(p.name)}" data-open="${p.id}">
+      <div class="ci-bd"><b>${esc(p.name)}</b><span>${p.cat} · Price on enquiry</span>
+      <div class="qty-sm"><button data-dec="${id}" aria-label="Decrease">−</button><span>${cart[id]}</span><button data-inc="${id}" aria-label="Increase">+</button>
+      <button data-rem="${id}" style="border:none;background:none;cursor:pointer;color:#d6336c;font-size:12px;margin-left:4px">Remove</button></div></div></div>`;
   }).join("");
 }
-function openCart(){ $("#cartDrawer").classList.add("open"); $("#cartOverlay").classList.add("open"); }
+function openCart(){ updateCartUI(); $("#cartDrawer").classList.add("open"); $("#cartOverlay").classList.add("open"); }
 function closeCart(){ $("#cartDrawer").classList.remove("open"); $("#cartOverlay").classList.remove("open"); }
-function openMenu(){ $("#slideMenu").classList.add("open"); $("#menuOverlay").classList.add("open"); $("#burger").setAttribute("aria-expanded","true"); }
-function closeMenu(){ $("#slideMenu").classList.remove("open"); $("#menuOverlay").classList.remove("open"); $("#burger").setAttribute("aria-expanded","false"); }
+function openMenu(){ $("#slideMenu").classList.add("open"); $("#menuOverlay").classList.add("open"); }
+function closeMenu(){ $("#slideMenu").classList.remove("open"); $("#menuOverlay").classList.remove("open"); }
 
-document.addEventListener("click",e=>{
-  const add=e.target.closest("[data-add]");
-  if(add){const id=add.dataset.add; cart[id]=(cart[id]||0)+1; updateCartUI(); openCart(); return;}
-  const f=e.target.closest("[data-filter]");
-  if(f){activeFilter=f.dataset.filter; renderFilters(); renderGrid(); return;}
-  const cl=e.target.closest("[data-catlink]");
-  if(cl){activeFilter=cl.dataset.catlink; renderFilters(); renderGrid(); return;}
-  const inc=e.target.closest("[data-inc]"); if(inc){cart[inc.dataset.inc]++; updateCartUI(); return;}
-  const dec=e.target.closest("[data-dec]"); if(dec){const id=dec.dataset.dec; cart[id]--; if(cart[id]<=0) delete cart[id]; updateCartUI(); return;}
-  const rem=e.target.closest("[data-rem]"); if(rem){delete cart[rem.dataset.rem]; updateCartUI(); return;}
+/* ---------- Checkout ---------- */
+function renderCheckoutSummary(){
+  const ids=Object.keys(cart);
+  const box=$("#coSummary");
+  if(!ids.length){ box.innerHTML=`<p style="color:var(--muted)">Your bag is empty.</p>`; return; }
+  box.innerHTML=ids.map(id=>{ const p=byId(id);
+    return `<div class="co-item"><img src="${IMG(p)}" alt="${esc(p.name)}"><div><b>${esc(p.name)}</b><span>${p.cat} · Qty ${cart[id]} · Price on enquiry</span></div></div>`;
+  }).join("")+`<div class="summary-line"><span>Items</span><span>${cartTotal()}</span></div><div class="summary-line"><span>Delivery charge</span><span>On enquiry</span></div>`;
+}
+function startCheckout(){
+  if(!Object.keys(cart).length){ toast("Your bag is empty — add a product first"); return; }
+  closeCart(); renderCheckoutSummary(); showView("checkout");
+}
+$("#checkoutForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=$("#coName").value.trim(), phone=$("#coPhone").value.replace(/\D/g,""), addr=$("#coAddress").value.trim(), area=$("#coArea").value;
+  let ok=true;
+  const mark=(id,valid)=>{ $(id).classList.toggle("invalid",!valid); if(!valid) ok=false; };
+  mark("#f-name",name.length>=2);
+  mark("#f-phone",phone.length>=11);
+  mark("#f-address",addr.length>=6);
+  mark("#f-area",!!area);
+  if(!ok){ toast("Please check the highlighted fields"); return; }
+  const pay=(document.querySelector('input[name="pay"]:checked')||{}).value||"Cash on Delivery";
+  const d=new Date();
+  const orderNo="JS-"+String(d.getFullYear()).slice(2)+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+"-"+String(Math.floor(1000+Math.random()*9000));
+  const items=Object.keys(cart).map(id=>{ const p=byId(id); return `<div class="summary-line"><span>${esc(p.name)} × ${cart[id]}</span><span>Price on enquiry</span></div>`; }).join("");
+  $("#orderNo").textContent=orderNo;
+  $("#confirmSummary").innerHTML=items+
+    `<div class="summary-line"><span>Deliver to</span><span style="text-align:right">${esc(name)}<br>${esc(addr)} (${esc(area)})</span></div>`+
+    `<div class="summary-line"><span>Phone</span><span>${esc($("#coPhone").value.trim())}</span></div>`+
+    `<div class="summary-line"><span>Payment</span><span>${esc(pay)}</span></div>`+
+    `<div class="summary-line total"><span>Total</span><span>Total on enquiry</span></div>`;
+  cart={}; saveState(); updateCartUI();
+  showView("confirm");
 });
-$("#searchInput").addEventListener("input",renderGrid);
-$("#burger").addEventListener("click",()=>$("#slideMenu").classList.contains("open")?closeMenu():openMenu());
+
+/* ---------- Events ---------- */
+document.addEventListener("click",e=>{
+  const nav=e.target.closest("[data-nav]");
+  if(nav){ e.preventDefault();
+    const v=nav.dataset.nav;
+    if(v==="shop") goShop("All");
+    else if(v==="visit"){ showView("home"); setTimeout(()=>{ const el=$("#visit"); if(el) el.scrollIntoView({behavior:"smooth"}); },60); }
+    else showView(v);
+    return;
+  }
+  const catlink=e.target.closest("[data-catlink]");
+  if(catlink){ e.preventDefault(); goShop(catlink.dataset.catlink); renderCats(); return; }
+  const catnav=e.target.closest("[data-catnav]");
+  if(catnav){ goShop(catnav.dataset.catnav); renderCats(); return; }
+  const wish=e.target.closest("[data-wish]");
+  if(wish){ e.stopPropagation(); toggleWish(wish.dataset.wish); return; }
+  const add=e.target.closest("[data-add]");
+  if(add){ e.stopPropagation(); addToBag(add.dataset.add,1); const b=add; b.textContent="✓ Added"; b.classList.add("added"); setTimeout(()=>{ b.textContent="Add to Bag +"; b.classList.remove("added"); },1500); return; }
+  const open=e.target.closest("[data-open]");
+  if(open){ closeCart(); openProduct(open.dataset.open); return; }
+  const f=e.target.closest("[data-filter]");
+  if(f){ activeFilter=f.dataset.filter; renderChips(); renderGrid(); renderCats(); return; }
+  const inc=e.target.closest("[data-inc]"); if(inc){ cart[inc.dataset.inc]++; saveState(); updateCartUI(); return; }
+  const dec=e.target.closest("[data-dec]"); if(dec){ const id=dec.dataset.dec; cart[id]--; if(cart[id]<=0) delete cart[id]; saveState(); updateCartUI(); return; }
+  const rem=e.target.closest("[data-rem]"); if(rem){ delete cart[rem.dataset.rem]; saveState(); updateCartUI(); return; }
+  const th=e.target.closest("[data-thumb]");
+  if(th){ const gal=JSON.parse($("#pdWrap").dataset.gal||"[]"); const img=$("#pdMainImg"); if(img&&gal[+th.dataset.thumb]) img.src=gal[+th.dataset.thumb];
+    $$("#pdWrap [data-thumb]").forEach(b=>b.classList.remove("on")); th.classList.add("on"); return; }
+  if(e.target.closest("#pdInc")){ setPdQty(pdQty+1); return; }
+  if(e.target.closest("#pdDec")){ setPdQty(pdQty-1); return; }
+  if(e.target.closest("#pdAdd")){ addToBag(currentProduct.id,pdQty); openCart(); return; }
+  if(e.target.closest("#pdBuy")){ addToBag(currentProduct.id,pdQty); startCheckout(); return; }
+  if(e.target.closest("#pdWish")){ toggleWish(currentProduct.id); return; }
+  if(e.target.closest("#pdCrumbCat")){ goShop(currentProduct?currentProduct.cat:"All"); renderCats(); return; }
+});
+$("#headerSearch").addEventListener("input",()=>{ if(activeView!=="shop"){ goShop("All"); } else renderGrid(); });
+$("#searchForm").addEventListener("submit",e=>{ e.preventDefault(); goShop("All"); });
+$("#photoFilter").addEventListener("change",renderGrid);
+$("#sortSelect").addEventListener("change",renderGrid);
+$("#burger").addEventListener("click",openMenu);
 $("#menuClose").addEventListener("click",closeMenu);
 $("#menuOverlay").addEventListener("click",closeMenu);
-document.querySelectorAll(".slide-menu nav a").forEach(a=>a.addEventListener("click",closeMenu));
 $("#cartOpen").addEventListener("click",openCart);
+$("#wishOpen").addEventListener("click",()=>showView("wishlist"));
 $("#stickyView").addEventListener("click",openCart);
 $("#cartClose").addEventListener("click",closeCart);
 $("#cartOverlay").addEventListener("click",closeCart);
-$("#enquireBtn").addEventListener("click",()=>window.open("https://www.facebook.com/jejuskyshop","_blank"));
-$("#searchToggle").addEventListener("click",()=>{document.getElementById("shop").scrollIntoView({behavior:"smooth"}); setTimeout(()=>$("#searchInput").focus(),600);});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeMenu(); closeCart();}});
-renderCats(); renderBest(); renderFilters(); renderGrid(); updateCartUI();
+$("#checkoutBtn").addEventListener("click",startCheckout);
+$("#continueBtn").addEventListener("click",()=>{ closeCart(); goShop("All"); });
+$("#coBack").addEventListener("click",()=>goShop("All"));
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ closeMenu(); closeCart(); }});
+renderCats(); renderBest(); renderNew(); renderChips(); renderGrid(); updateCartUI();
 </script>
 </body>
 </html>
