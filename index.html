@@ -11,8 +11,8 @@
 <meta name="description" content="Jeju Sky Shop — Korean cosmetics & skin care and women's fashion in Uttara, Dhaka. Shop dresses, cosmetics, shoes, bags, body wash, innerwear and accessories. Cash on Delivery across Bangladesh. Prices on enquiry.">
 <style>
 :root{
-  --pink:#d6336c; --pink-dark:#b02455; --pink-soft:#fdeef3; --pink-pale:#fff5f8;
-  --cream:#fff; --page:#fdf9f7; --ink:#241a1e; --plum:#2b1d22; --muted:#7a6a70; --line:#efe3e8;
+  --pink:#b06a76; --pink-dark:#8f525e; --pink-soft:#f6ecea; --pink-pale:#fbf7f4;
+  --cream:#fff; --page:#faf7f3; --ink:#2b2625; --plum:#232020; --muted:#8a7b78; --line:#e9ded8;
   --green:#1e7d32; --amber-bg:#fff3cd; --amber-bd:#d9b96a; --amber-tx:#6b5316;
   --sans:"Inter",Arial,Helvetica,sans-serif; --serif:"Playfair Display",Georgia,"Times New Roman",serif;
 }
@@ -25,10 +25,10 @@ a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.2}
 p{margin:0 0 12px}
 button{font-family:var(--sans)}
-.btn{display:inline-block;text-decoration:none;background:var(--pink);color:#fff;border:1px solid var(--pink);padding:13px 26px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;border-radius:999px;cursor:pointer;text-align:center;transition:background .25s ease,transform .25s ease,box-shadow .25s ease;box-shadow:0 6px 18px rgba(214,51,108,.22)}
-.btn:hover{background:var(--pink-dark);border-color:var(--pink-dark);transform:translateY(-1px);box-shadow:0 10px 24px rgba(214,51,108,.28)}
+.btn{display:inline-block;text-decoration:none;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:13px 26px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border-radius:999px;cursor:pointer;text-align:center;transition:background .25s ease,border-color .25s ease}
+.btn:hover{background:#453e3c;border-color:#453e3c}
 .btn.ghost{background:#fff;color:var(--ink);border-color:var(--ink)}
-.btn.ghost:hover{border-color:var(--pink);color:var(--pink)}
+.btn.ghost:hover{border-color:var(--ink);color:var(--ink);background:var(--pink-pale)}
 .btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
 .btn.dark:hover{background:#333}
 .btn.block{width:100%}
@@ -39,7 +39,7 @@ button{font-family:var(--sans)}
 .view.active{display:block}
 
 /* Top announcement bar */
-.announce{background:linear-gradient(90deg,#c2185b,var(--pink) 55%,#e7548a);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.06em;padding:10px 14px}
+.announce{background:#f1e7e2;color:var(--ink);text-align:center;font-size:12px;letter-spacing:.08em;padding:9px 14px;font-weight:500}
 .announce b{font-weight:700}
 
 /* Header — Shopify/Amazon style: logo | search | icons */
@@ -51,16 +51,16 @@ header.site{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px s
 .brand .bt b{font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:.1em;color:var(--pink);white-space:nowrap}
 .brand .bt small{display:block;font-size:9px;letter-spacing:.28em;color:var(--muted);white-space:nowrap}
 .search-bar{flex:1;display:flex;min-width:0}
-.search-bar input{flex:1;min-width:0;height:46px;border:2px solid var(--pink);border-right:none;border-radius:999px 0 0 999px;padding:0 18px;font-size:14px;font-family:var(--sans);outline:none;background:#fff}
-.search-bar input:focus{box-shadow:0 0 0 3px rgba(214,51,108,.18)}
-.search-bar button{height:46px;background:var(--pink);color:#fff;border:2px solid var(--pink);border-radius:0 999px 999px 0;padding:0 20px;font-size:17px;cursor:pointer;flex-shrink:0}
+.search-bar input{flex:1;min-width:0;height:46px;border:1px solid var(--line);border-right:none;border-radius:999px 0 0 999px;padding:0 18px;font-size:14px;font-family:var(--sans);outline:none;background:#fff}
+.search-bar input:focus{box-shadow:0 0 0 3px rgba(43,38,37,.10)}
+.search-bar button{height:46px;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:0 999px 999px 0;padding:0 20px;font-size:17px;cursor:pointer;flex-shrink:0}
 .head-icons{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .icon-btn{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:52px;height:auto;min-height:56px;background:none;border:none;border-radius:10px;cursor:pointer;font-size:20px;color:var(--ink);text-decoration:none;padding:5px 8px 4px;transition:background .2s ease}
 .icon-btn span.lbl{font-size:10px;letter-spacing:.04em;margin-top:1px}
 .icon-btn:hover{background:var(--pink-pale)}
 .count-badge{position:absolute;top:0;right:2px;background:var(--pink);color:#fff;font-size:11px;font-weight:700;min-width:19px;height:19px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #fff}
-.burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:var(--pink);border:1px solid var(--pink);border-radius:8px;cursor:pointer;padding:0;flex-shrink:0}
-.burger span{display:block;width:20px;height:2px;background:#fff}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:#fff;border:1px solid var(--line);border-radius:50%;cursor:pointer;padding:0;flex-shrink:0}
+.burger span{display:block;width:20px;height:2px;background:var(--ink)}
 /* Category nav strip (Amazon-style) */
 .catnav{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
 .catnav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 8px}
@@ -72,90 +72,73 @@ header.site{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px s
 /* Hero — real pink banner, NEVER cropped: width 100%, height auto, contain */
 .hero{background:var(--pink-pale)}
 .hero-img img{width:100%;height:auto;object-fit:contain;display:block;margin:0 auto}
-.hero-copy{background:#fff;border-bottom:1px solid var(--line);text-align:center;padding:44px 16px 46px}
-.hero-copy h1{font-family:var(--serif);font-weight:500;font-size:34px;margin:14px auto 14px;max-width:22ch}
+.hero-copy{background:#fff;border-bottom:1px solid var(--line);text-align:center;padding:36px 16px 56px}
+.hero-copy h1{font-family:var(--serif);font-weight:500;font-size:32px;margin:12px auto 12px;max-width:22ch}
 .hero-copy h1 em{color:var(--pink);font-style:italic}
 .hero-copy p{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:60ch;margin:0 auto 22px}
 .hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.hero-stats{display:flex;gap:14px 30px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-size:13px;color:var(--muted)}
-.hero-stats b{color:var(--ink);font-size:15px;font-family:var(--serif)}
-
-/* Trust badges */
-.trustbar{background:#fff;border-bottom:1px solid var(--line)}
-.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
-.trust-cell{padding:24px 14px;text-align:center;border-bottom:1px solid var(--pink-pale)}
-.trust-cell .ic{font-size:22px;width:54px;height:54px;border-radius:50%;background:var(--pink-soft);color:var(--pink);display:flex;align-items:center;justify-content:center;margin:0 auto}
-.trust-cell b{display:block;font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.02em;margin:10px 0 3px}
-.trust-cell span{font-size:12.5px;color:var(--muted)}
 
 /* Sections */
-section.block{padding:52px 0 10px}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
-.sec-head h2{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:.01em}
+section.block{padding:64px 0 8px}
+.sec-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;margin-bottom:30px}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:28px;letter-spacing:.01em}
 .sec-head p{color:var(--muted);margin:5px 0 0;font-size:14px;max-width:60ch}
 .sec-head .link{color:var(--pink);font-weight:600;font-size:13px;text-decoration:none;white-space:nowrap;border-bottom:1px solid var(--pink);padding-bottom:2px}
 
 /* Category tiles — clean shop style: image on top, label below */
-.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.cat-tile{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;display:block;box-shadow:0 2px 10px rgba(36,26,30,.05);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
-.cat-tile:hover{border-color:var(--pink);box-shadow:0 16px 32px rgba(214,51,108,.14);transform:translateY(-3px)}
+.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.cat-tile{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;display:block;transition:transform .3s ease,border-color .3s ease}
+.cat-tile:hover{border-color:#d5c3bd;transform:translateY(-2px)}
 .cat-tile img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .cat-tile .cl{padding:14px 14px 16px}
-.cat-tile .cl b{font-family:var(--serif);font-weight:600;font-size:17px;display:block}
+.cat-tile .cl b{font-family:var(--serif);font-weight:500;font-size:16px;display:block}
 .cat-tile .cl span{font-size:12.5px;color:var(--pink);font-weight:600;letter-spacing:.04em}
 
 /* Product grid — uniform Shopify-style cards */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.card{background:#fff;border:1px solid #f3e7ec;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;position:relative;box-shadow:0 2px 10px rgba(36,26,30,.04);transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
-.card:hover{border-color:#f3c6d6;box-shadow:0 18px 36px rgba(214,51,108,.14);transform:translateY(-4px)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:#fff;border:1px solid #ece1dc;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;position:relative;transition:transform .35s ease,border-color .35s ease}
+.card:hover{border-color:#d5c3bd;transform:translateY(-2px)}
 .card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--pink-pale)}
 .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.card:hover .ph img{transform:scale(1.06)}
-.badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.96);color:var(--pink);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.badge.sample{background:var(--amber-bg);border:1px solid var(--amber-bd);color:var(--amber-tx)}
+.card:hover .ph img{transform:scale(1.04)}
+.badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.96);color:var(--pink);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;z-index:2;border:1px solid var(--line)}
+.badge.sample{background:#fbf6e9;border:1px solid #e2d3a6;color:#7a6a3f}
 .heart-btn{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.96);font-size:17px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08);transition:transform .2s ease,color .2s ease}
 .heart-btn:hover{transform:scale(1.08)}
 .heart-btn.on{color:var(--pink);border-color:var(--pink)}
-.card .bd{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+.card .bd{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
 .card .cat{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700}
-.card h3{font-family:var(--serif);font-size:17px;font-weight:600;margin:6px 0 5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:46px}
-.card .benefit{font-size:12.5px;color:var(--muted);margin-bottom:10px;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card .price{font-size:14px;font-weight:600;margin-bottom:12px;letter-spacing:.02em}
+.card h3{font-family:var(--serif);font-size:15.5px;font-weight:500;margin:6px 0 8px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:42px}
+.card .price{font-size:13px;font-weight:500;color:var(--muted);margin-bottom:14px;letter-spacing:.02em}
 .card .price span{font-weight:400;color:var(--muted);font-size:12px}
-.add-btn{width:100%;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:12px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:background .25s ease,transform .25s ease}
-.add-btn:hover{background:var(--pink);border-color:var(--pink);transform:translateY(-1px)}
+.add-btn{width:100%;background:#fff;color:var(--ink);border:1px solid var(--ink);padding:12px;border-radius:999px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:background .25s ease,color .25s ease}
+.add-btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
 .add-btn.added{background:var(--green);border-color:var(--green)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:44px 10px;background:#fff;border:1px solid var(--line);border-radius:12px}
 
 /* Shop toolbar */
-.toolbar{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px;box-shadow:0 2px 10px rgba(36,26,30,.04)}
+.toolbar{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
 .toolbar select{height:42px;border:1px solid var(--line);border-radius:999px;padding:0 12px;font-size:13.5px;background:#fff;font-family:var(--sans);max-width:100%}
 .toolbar .spacer{flex:1}
 .result-count{font-size:13px;color:var(--muted);width:100%}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:999px;font-size:13px;cursor:pointer;min-height:38px;transition:all .2s ease}
-.chip:hover{border-color:var(--pink);color:var(--pink)}
-.chip.active{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600;box-shadow:0 4px 12px rgba(214,51,108,.25)}
-
-/* Promo banner */
-.banner{background:linear-gradient(120deg,#c2185b,var(--pink) 55%,#e7548a);color:#fff;border-radius:20px;padding:44px 32px;margin:30px 0 8px;box-shadow:0 18px 40px rgba(214,51,108,.22)}
-.banner h2{font-family:var(--serif);font-weight:500;font-size:30px}
-.banner p{color:rgba(255,255,255,.9);max-width:56ch;margin:10px 0 16px}
-.banner .btn{background:#fff;color:var(--pink);border-color:#fff}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:500}
 
 /* UGC */
 .ugc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.ugc-grid a{border-radius:10px;overflow:hidden;aspect-ratio:1;display:block}
+.ugc-grid a{border-radius:6px;overflow:hidden;aspect-ratio:1;display:block}
 .ugc-grid img{width:100%;height:100%;object-fit:cover}
 
 /* Visit + footer */
-.visit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;margin:30px 0 8px;box-shadow:0 4px 20px rgba(36,26,30,.05)}
+.visit{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;margin:30px 0 8px}
 .visit-grid{display:grid;gap:20px}
 .visit-card h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:8px}
 .visit-card address{font-style:normal;color:var(--muted);margin-bottom:14px}
 .visit-card .row{margin-bottom:8px;font-size:14px}
 .visit-card .row b{color:var(--pink)}
-footer{background:var(--plum);color:#d8c9ce;padding:60px 0 120px;margin-top:48px}
+footer{background:var(--plum);color:#d8c9ce;padding:52px 0 120px;margin-top:64px}
 .foot-grid{display:grid;gap:26px}
 footer h4{font-family:var(--serif);font-weight:500;font-size:20px;color:#fff;margin:0 0 14px;letter-spacing:.12em}
 footer a{color:#d8c9ce;text-decoration:none;display:block;padding:4px 0;font-size:14px}
@@ -165,8 +148,8 @@ footer .fine{font-size:12px;color:#9a8890;margin-top:26px;border-top:1px solid #
 /* Product detail view */
 .crumb{font-size:13px;color:var(--muted);padding:16px 0 0}
 .crumb button{background:none;border:none;color:var(--pink);cursor:pointer;font-size:13px;padding:0;font-weight:700}
-.pd{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;margin-top:14px;display:grid;gap:28px;box-shadow:0 4px 20px rgba(36,26,30,.05)}
-.pd-gallery .main{border-radius:12px;overflow:hidden;background:var(--pink-pale);aspect-ratio:4/5}
+.pd{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-top:14px;display:grid;gap:28px}
+.pd-gallery .main{border-radius:8px;overflow:hidden;background:var(--pink-pale);aspect-ratio:4/5}
 .pd-gallery .main img{width:100%;height:100%;object-fit:cover}
 .pd-thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .pd-thumbs button{width:72px;height:90px;padding:0;border:2px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;background:#fff}
@@ -195,12 +178,12 @@ footer .fine{font-size:12px;color:#9a8890;margin-top:26px;border-top:1px solid #
 .step{flex:1;min-width:110px;text-align:center;font-size:12.5px;color:var(--muted);border-top:3px solid var(--line);padding-top:8px}
 .step.on{color:var(--pink);border-color:var(--pink);font-weight:700}
 .co-grid{display:grid;gap:16px}
-.co-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 2px 12px rgba(36,26,30,.04)}
+.co-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px}
 .co-card h2{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:14px}
 .field{margin-bottom:14px}
 .field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
 .field input,.field select,.field textarea{width:100%;height:46px;border:1px solid var(--line);border-radius:10px;padding:0 14px;font-size:14px;font-family:var(--sans);transition:border-color .2s ease,box-shadow .2s ease}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px rgba(214,51,108,.15)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px rgba(176,106,118,.15)}
 .field textarea{height:auto;min-height:84px;padding:10px 12px;resize:vertical}
 .field .err{color:#c62828;font-size:12px;margin-top:4px;display:none}
 .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#c62828}
@@ -270,17 +253,14 @@ footer .fine{font-size:12px;color:#9a8890;margin-top:26px;border-top:1px solid #
   .search-bar{order:3;flex-basis:100%}
   .icon-btn span.lbl{display:none}
   .icon-btn{min-width:42px;height:42px}
-  .hero-copy h1{font-size:28px}
+  .hero-copy h1{font-size:26px}
   .sec-head h2{font-size:23px}
-  section.block{padding:26px 0 4px}
+  section.block{padding:44px 0 6px}
   .card h3{font-size:14px;min-height:36px}
   .pd-info h1{font-size:24px}
 }
 @media(min-width:700px){
   .wrap{padding:0 24px}
-  .trust-grid{grid-template-columns:repeat(4,1fr)}
-  .trust-cell{border-bottom:none;border-right:1px solid var(--pink-pale)}
-  .trust-cell:last-child{border-right:none}
   .cat-grid{grid-template-columns:repeat(4,1fr)}
   .grid{grid-template-columns:repeat(3,1fr)}
   .ugc-grid{grid-template-columns:repeat(6,1fr)}
@@ -293,10 +273,10 @@ footer .fine{font-size:12px;color:#9a8890;margin-top:26px;border-top:1px solid #
   .toast{bottom:30px}
 }
 @media(min-width:1024px){
-  .grid{grid-template-columns:repeat(4,1fr)}
-  .hero-copy h1{font-size:40px}
-  .card{transition:transform .25s ease,box-shadow .25s ease}
-  .card:hover{transform:translateY(-3px)}
+  .grid{grid-template-columns:repeat(4,1fr);gap:24px}
+  .hero-copy h1{font-size:38px}
+  .card{transition:transform .25s ease,border-color .25s ease}
+  .card:hover{transform:translateY(-2px)}
 }
 ::selection{background:var(--pink);color:#fff}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
@@ -304,7 +284,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </head>
 <body>
 
-<div class="announce"><b>Cash on Delivery</b> across Bangladesh &nbsp;·&nbsp; Authentic Korean products &nbsp;·&nbsp; Visit our Uttara shop — RAK Tower, Sector-3</div>
+<div class="announce">Cash on Delivery across Bangladesh &nbsp;·&nbsp; Visit our Uttara shop — RAK Tower, Sector-3</div>
 
 <header class="site">
   <div class="wrap head-main">
@@ -348,49 +328,28 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <p>Korean cosmetics &amp; skin care, women's dresses, shoes, bags and more — everything under one roof, at our pink shop in Uttara. Prices on enquiry.</p>
       <div class="hero-cta">
         <button class="btn" data-nav="shop">Shop the Collection →</button>
-        <button class="btn ghost" data-nav="visit">Visit the Shop</button>
-      </div>
-      <div class="hero-stats">
-        <span><b>4,023</b> Facebook followers</span>
-        <span><b>62</b> products in store</span>
-        <span><b>Cash on Delivery</b> across Bangladesh</span>
       </div>
     </div>
   </section>
 
-  <div class="trustbar"><div class="wrap trust-grid">
-    <div class="trust-cell"><div class="ic">✦</div><b>Authentic Korean Products</b><span>Genuine cosmetics &amp; skin care</span></div>
-    <div class="trust-cell"><div class="ic">◈</div><b>Cash on Delivery</b><span>Pay when your order arrives</span></div>
-    <div class="trust-cell"><div class="ic">✈</div><b>Delivery Across Bangladesh</b><span>From our Uttara shop to your door</span></div>
-    <div class="trust-cell"><div class="ic">↺</div><b>Easy Exchange</b><span>Simple, friendly in-store exchange</span></div>
-  </div></div>
 
   <section class="block"><div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2><p>Tap a category to shop it — dresses, cosmetics, shoes, bags and more.</p></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">View all products →</button></div>
+    <div class="sec-head"><span class="eyebrow">Shop by Category</span><h2>Everything under one roof</h2></div>
     <div class="cat-grid" id="catGrid"></div>
   </div></section>
 
   <section class="block"><div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Most Loved</span><h2>Best sellers</h2><p>The pieces our customers keep coming back for.</p></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">View all →</button></div>
+    <div class="sec-head"><span class="eyebrow">Most Loved</span><h2>Best sellers</h2></div>
     <div class="grid" id="bestGrid"></div>
   </div></section>
 
   <section class="block"><div class="wrap">
-    <div class="banner">
-      <span class="eyebrow" style="color:#ffd9e6">New Season · In Store Now</span>
-      <h2>Fresh arrivals, in store now.</h2>
-      <p>New Korean skin care, new dresses, new bags — walk into our pink shop in Uttara and see what's new this week, or message us on Facebook.</p>
-      <button class="btn" style="background:#fff;color:var(--pink);border-color:#fff" onclick="window.open('https://www.facebook.com/jejuskyshop','_blank')">Message Us on Facebook →</button>
-    </div>
-  </div></section>
-
-  <section class="block"><div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Just In</span><h2>New arrivals</h2><p>The newest pieces added to the shop.</p></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">Shop all →</button></div>
+    <div class="sec-head"><span class="eyebrow">Just In</span><h2>New arrivals</h2></div>
     <div class="grid" id="newGrid"></div>
   </div></section>
 
   <section class="block"><div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Follow Along</span><h2>@jejuskyshop on Facebook</h2><p>Shop tours, new arrivals and everyday favourites from our Uttara shop.</p></div><a class="link" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Follow on Facebook ↗</a></div>
+    <div class="sec-head"><span class="eyebrow">Follow Along</span><h2>@jejuskyshop on Facebook</h2><a class="link" href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener">Follow on Facebook ↗</a></div>
     <div class="ugc-grid">
       <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-1.jpg" alt="Makeup favourites" loading="lazy"></a>
       <a href="https://www.facebook.com/jejuskyshop" target="_blank" rel="noopener"><img src="assets/real/ugc-2.jpg" alt="Pretty in pink" loading="lazy"></a>
@@ -402,7 +361,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   </div></section>
 
   <section class="block" id="visit"><div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Come Say Hello</span><h2>Visit the shop</h2><p>Our pink shop in Uttara — walk in, try things on, and ask us anything about Korean skin care.</p></div></div>
+    <div class="sec-head"><span class="eyebrow">Come Say Hello</span><h2>Visit the shop</h2></div>
     <div class="visit"><div class="visit-grid">
       <div class="visit-card">
         <h3>Jeju Sky Shop</h3>
@@ -453,7 +412,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   <div class="wrap">
     <div class="crumb"><button data-nav="home">Home</button> &nbsp;/&nbsp; <button id="pdCrumbCat">Shop</button> &nbsp;/&nbsp; <span id="pdCrumbName"></span></div>
     <div id="pdWrap"></div>
-    <section class="block"><div class="sec-head"><div><h2>You may also like</h2></div><button class="link" data-nav="shop" style="background:none;border:none;cursor:pointer">View all →</button></div>
+    <section class="block"><div class="sec-head"><h2>You may also like</h2></div>
     <div class="grid" id="relatedGrid"></div></section>
   </div>
 </div>
@@ -682,7 +641,6 @@ function cardHTML(p){
     <div class="ph"><img src="${IMG(p)}" alt="${esc(p.name)}" loading="lazy">${p.local?"":'<span class="badge sample">Sample</span>'}
     <button class="heart-btn${wished?" on":""}" data-wish="${p.id}" aria-label="Save to wishlist">${wished?"♥":"♡"}</button></div>
     <div class="bd"><span class="cat">${p.cat}</span><h3>${esc(p.name)}</h3>
-    <p class="benefit">${esc(p.benefit)}</p>
     <p class="price">Price on enquiry <span>· ask us</span></p>
     <button class="add-btn" data-add="${p.id}">Add to Bag +</button></div></article>`;
 }
@@ -757,7 +715,7 @@ function openProduct(id){
         <button class="btn ghost" id="pdWish">${wished?"♥ Saved in Wishlist":"♡ Save to Wishlist"}</button>
       </div>
       <div class="pd-actions">
-        <button class="btn dark" id="pdAdd">Add to Bag</button>
+        <button class="btn ghost" id="pdAdd">Add to Bag</button>
         <button class="btn" id="pdBuy">Buy Now →</button>
       </div>
       <div class="pd-meta">
@@ -816,7 +774,7 @@ function updateCartUI(){
     return `<div class="cart-item"><img src="${IMG(p)}" alt="${esc(p.name)}" data-open="${p.id}">
       <div class="ci-bd"><b>${esc(p.name)}</b><span>${p.cat} · Price on enquiry</span>
       <div class="qty-sm"><button data-dec="${id}" aria-label="Decrease">−</button><span>${cart[id]}</span><button data-inc="${id}" aria-label="Increase">+</button>
-      <button data-rem="${id}" style="border:none;background:none;cursor:pointer;color:#d6336c;font-size:12px;margin-left:4px">Remove</button></div></div></div>`;
+      <button data-rem="${id}" style="border:none;background:none;cursor:pointer;color:var(--pink);font-size:12px;margin-left:4px">Remove</button></div></div></div>`;
   }).join("");
 }
 function openCart(){ updateCartUI(); $("#cartDrawer").classList.add("open"); $("#cartOverlay").classList.add("open"); }
